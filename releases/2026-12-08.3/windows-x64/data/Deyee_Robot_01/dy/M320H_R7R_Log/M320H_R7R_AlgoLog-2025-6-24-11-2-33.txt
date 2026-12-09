@@ -1,0 +1,217 @@
+M320H_R7R_P0------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------！！！！
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/cal_data/M_C2T.txt
+DR.txt2vec——尺寸4 4
+M320H_R7R_P0------------------------------存储日志---------------------------------
+ 
+M320H_R7R_P0--算法版本：M320H_R7R_T_2025.05.26.01
+AL.DelLog——检查日志长度...... 
+AL.DelLog——****** 剔除无效文件名字：.
+AL.DelLog——****** 剔除无效文件名字：..
+AL.DelLog——@@@@有效文件名：  M320H_R7R_AlgoLog-2025-6-24-11-2-33.txt —— 1
+AL.DelLog——---------------------------
+
+AL.DelLog——删除多余日志!!!! 上限为：1/15
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/Spin_param.txt
+DR.txt2vec——尺寸1 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/mode.txt
+DR.txt2vec——尺寸3 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/part_rank.txt
+DR.txt2vec——尺寸1 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/part_chose.txt
+DR.txt2vec——尺寸9 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/meal.txt
+DR.txt2vec——尺寸2 1
+M320H_R7R_P0--机器正位运行-Front！！！
+M320H_R7R_P0--P0-------结束！！！
+M320H_R7R_P1------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------！！！！
+M320H_R7R_P1------------点云读取----------！！！！
+M320H_R7R_P1------- Read point success......
+M320H_R7R_P1------------P1,读取结束----------！！！！
+M320H_R7R_P2------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------！！！！
+M320H_R7R_P2--P2-------开始......
+M320H_R7R_P2--修改后的seg_v_min&seg_v_min:40, 280, 0
+M320H_R7R_P2--num_nan：42819
+M320H_R7R_P2------------pc_z_min: 601
+M320H_R7R_P2------------深度点云分割:601, 751
+M320H_R7R_P2------------点云分割结束、生成掩膜矩阵---------！！！！！！！！
+PP.Gen_Line_LL__SL——L_LL_set-num140, 90
+PP.Gen_Line_LL__SL——L_SL_set-num140, 230
+PP.Loca_line_cut——-------------降噪分割--------------！！！！！！
+PP.Loca_line_cut——L_LL L_SL 位置: 90, 230
+PP.Loca_line_cut——L_LL L_SL 长度: 140, 139
+PP.Gen_Line_LL__SL——Sel_L_LL-num139
+PP.Gen_Line_LL__SL——Sel_L_SL-num138
+ L_LL-num: 139
+ L_SL-num: 138
+PP.Denoise_Seg——-------------降噪分割--------------！！！！！！
+PP.Denoise_Seg——-------------X梯度--------------！！！！！！
+PP.Denoise_Seg——-------------Y梯度--------------！！！！！！
+PP.Denoise_Seg——-------------XY合并--------------！！！！！！
+M320H_R7R_P2------------人体边界处理----------！！！！！！！！
+M320H_R7R_P2------------P2结束----------！！！！
+M320H_R7R_P3------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------！！！！
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_All.txt
+DR.txt2vec——尺寸8 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Line_L.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Line_L_i.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Line_R.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Line_R_i.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Loin_8.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_shoulder_8.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Loin_C.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_shoulder_LC.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_shoulder_RC.txt
+DR.txt2vec——尺寸5 1
+M320H_R7R_P3--正前方运行套餐.......20
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/SPT/SPT_TRA/M_New_F_SpT_B0_R.txt
+DR.txt2vec——尺寸10691 2
+M320H_R7R_P3--正前方运行套餐.......20_1——（0左）：
+M320H_R7R_P3-c_v、c_u、len_L、len_S164,122,140,190
+M320H_R7R_P3-Sp_a:0
+M320H_R7R_P3-Sp_a k_L k_S a1 b1: 0, 0.853383, 0.853383, 0, 0.853383
+Mov_U: -3
+缩放比例L_LL0: 90,50
+缩放比例L_LLe: 90,188
+缩放比例L_SL0: 23051,
+缩放比例L_SLe: 230,188
+VUA.ad_trace——maked!!!!!! 
+VUA.ad_trace——maked!!!!!! 
+M320H_R7R_P3--旋转伸缩!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+VUA.Pixel_Cut——in_cut: 7433
+VUA.Pixel_Cut——out_cut: 7402
+VUA.Pixel_Cut——maked!!!!!! 
+M320H_R7R_P3--Pixel_Cut!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+VUA.Con_VU_EH——---done!!!!!!
+M320H_R7R_P3--衔接首尾轨迹!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+VUA.Pixel_Cut——in_cut: 7433
+VUA.Pixel_Cut——out_cut: 7402
+VUA.Pixel_Cut——maked!!!!!! 
+M320H_R7R_P3---去除无效点位成功！！！
+M320H_R7R_P3--P_all_out-num: 5583
+M320H_R7R_P3--P_part_out-num: 7402
+M320H_R7R_P3--------------save P_all_out.txt ......
+FS.Save_Data——------Data--Saving......
+FS.Save_Data——Data:5583
+FS.Save_Data——--------数据清空 准备写入.....
+FS.Save_Data——-------Data---Saving Done!!!!!!
+M320H_R7R_P3--------------save P_all_out.txt done!!!!!!
+M320H_R7R_P3-------部位轨迹-------imwrite(png_Tra_part, body_mask0)    done!!!!!!
+M320H_R7R_P3--------全部轨迹------imwrite(png_Tra_all, body_mask0)    done!!!!!!
+M320H_R7R_P3--P3------------------ok
+M320H_R7R_P4------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------！！！！
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/cal_data/M_B2R_R.txt
+DR.txt2vec——尺寸4 4
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/cal_data/M_C2T.txt
+DR.txt2vec——尺寸4 4
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/pose_cap_R.txt
+DR.txt2vec——尺寸6 1
+M320H_R7R_P4--------机器正位运行-Front......
+M320H_R7R_P4--------新相机结构筛选空间......
+DT.Sel_RNM--------机器正位运行-Front赋值......
+D6T.Gen_M_C2B——Mat---变换矩阵计算......
+D6T.Gen_M_C2B——------done!!!
+VUA.Mat_simple——VU---采样矩阵.....
+VUA.Mat_simple——VU---采样矩阵边界
+VUA.Mat_simple——采样矩阵边界极值: 60, 257, 51, 189
+VUA.Mat_simple——边界极值修正: 0, 317, 0, 240
+VUA.Mat_simple——Mat------tra_mask done!!!
+VUA.Mat_simple——Vec------tra_mask done!!!
+D6T.Coor_Trans——xyz------采样赋值......
+D6T.Coor_Trans——xyz------points赋值......
+D6T.Coor_Trans——xyz------points赋值   done!!!!!
+M320H_R7R_P4--xyz------采样赋值......
+M320H_R7R_P4--P_all_out：5583
+D6T.Gen_6D——法向计算开始......
+D6T.Gen_6D——法向计算结束!!!!!!
+D6T.Gen_6D——The run time is: 2.07144
+D6T.Gen_6D——--6D--------Gen-------
+
+ P_all_out：5583
+D6T.Gen_6D——-----P_all_out制作......
+D6T.Gen_6D——-----P_all_out_6D 制作完成！！！！！！
+M320H_R7R_P4--------P_all_out_6D--保存txt---......
+FS.Save_Data——------Data--Saving......
+FS.Save_Data——Data:1045
+FS.Save_Data——--------数据清空 准备写入.....
+FS.Save_Data——-------Data---Saving Done!!!!!!
+M320H_R7R_P4---------save---P_all_out_6D---ending!!!!!!!
+M320H_R7R_P4--trace_part selecting..............
+M320H_R7R_P4--trace_part selecting done.....................
+D6A.Add_Weight_6D——-----完成！！！！！！
+M320H_R7R_P4--平滑轨迹--!!!!!!!!!!!!!!!!!!!!!!!!
+D6A.Mov_avg——-----完成！！！！！！
+D6A.Mov_avg——-----完成！！！！！！
+D6A.Mov_avg——-----完成！！！！！！
+D6A.Smo_XYZ——-----完成！！！！！！
+D6A.Insert_Angle——-----完成！！！！！！
+D6A.Con_6D——6D---尾首衔接......
+D6A.Con_6D——X_Con：2310
+D6A.Con_6D——尾首衔接完成！！！
+M320H_R7R_P4--calculate 6D trace ------------------------ending!!!!
+M320H_R7R_P4--Sel_out_x: 2310
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/Pre_n.txt
+DR.txt2vec——尺寸1 1
+D6A.Del_S_C_6D....去除小圈折返情况
+D6A.Del_S_C_6D——完成！！！
+D6A.Mov_avg——-----完成！！！！！！
+D6A.Mov_avg——-----完成！！！！！！
+D6A.Mov_avg——-----完成！！！！！！
+D6A.Smo_XYZ——-----完成！！！！！！
+D6A.Insert_Angle——-----完成！！！！！！
+FS.Save_out_6D——-------------------Save-------Sel_out_6D......
+FS.Save_out_6D——Out_X:2288
+FS.Save_out_6D——--------数据清空 准备写入.....
+FS.Save_out_6D1——-------------------Save-------Sel_out_6D  done!!!!!
+M320H_R7R_P4正前朝右边|侧方位--轨迹顺行qx!!!!!
+M320H_R7R_P4--save _Select Out 6D trace ------------------------done done done !!!!!!!!!!!!!!!!!
+M320H_R7R_P4--P4-------ok！！！

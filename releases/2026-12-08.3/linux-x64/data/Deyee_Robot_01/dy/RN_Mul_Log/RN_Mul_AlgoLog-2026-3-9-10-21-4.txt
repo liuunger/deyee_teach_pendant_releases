@@ -1,0 +1,134 @@
+RN_Mul_P0------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------！！！！
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/cal_data/M_C2T.txt
+DR.txt2vec——尺寸4 4
+
+ DR.txt2vec——文件读取
+RN_Mul_P0------------------------------存储日志---------------------------------
+ 
+RN_Mul_P0--算法版本：RN_Mul_H3_2026.01.16.01
+AL.DelLog——检查日志长度...... 
+AL.DelLog——****** 剔除无效文件名字：.
+AL.DelLog——****** 剔除无效文件名字：..
+AL.DelLog——@@@@有效文件名：  RN_Mul_AlgoLog-2026-3-9-10-1-56.txt —— 1
+AL.DelLog——@@@@有效文件名：  RN_Mul_AlgoLog-2026-3-9-10-21-4.txt —— 2
+AL.DelLog——@@@@有效文件名：  RN_Mul_AlgoLog-2026-2-9-14-21-53.txt —— 3
+AL.DelLog——@@@@有效文件名：  RN_Mul_AlgoLog-2026-2-9-14-27-49.txt —— 4
+AL.DelLog——@@@@有效文件名：  RN_Mul_AlgoLog-2026-3-1-16-44-45.txt —— 5
+AL.DelLog——@@@@有效文件名：  RN_Mul_AlgoLog-2026-3-2-16-51-58.txt —— 6
+AL.DelLog——@@@@有效文件名：  RN_Mul_AlgoLog-2026-3-6-10-40-11.txt —— 7
+AL.DelLog——@@@@有效文件名：  RN_Mul_AlgoLog-2026-3-1-16-36-59.txt —— 8
+AL.DelLog——@@@@有效文件名：  RN_Mul_AlgoLog-2026-3-3-15-43-9.txt —— 9
+AL.DelLog——@@@@有效文件名：  RN_Mul_AlgoLog-2026-3-6-10-39-45.txt —— 10
+AL.DelLog——@@@@有效文件名：  RN_Mul_AlgoLog-2026-3-8-20-22-31.txt —— 11
+AL.DelLog——@@@@有效文件名：  RN_Mul_AlgoLog-2026-2-9-14-50-5.txt —— 12
+AL.DelLog——@@@@有效文件名：  RN_Mul_AlgoLog-2026-3-1-16-36-27.txt —— 13
+AL.DelLog——@@@@有效文件名：  RN_Mul_AlgoLog-2026-3-2-20-25-4.txt —— 14
+AL.DelLog——@@@@有效文件名：  RN_Mul_AlgoLog-2026-3-8-19-33-57.txt —— 15
+AL.DelLog——@@@@有效文件名：  RN_Mul_AlgoLog-2026-2-9-14-32-7.txt —— 16
+AL.DelLog——@@@@有效文件名：  RN_Mul_AlgoLog-2026-3-1-16-12-11.txt —— 17
+AL.DelLog——---------------------------
+
+AL.DelLog——删除多余日志!!!! 上限为：17/15
+AL.DelLog——delete_file：/sdcard/dy/RN_Mul_Log/RN_Mul_AlgoLog-2026-2-9-14-21-53.txt
+当前相机像素：width: 320/height: 240
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/Spin_param.txt
+DR.txt2vec——尺寸1 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/mode.txt
+DR.txt2vec——尺寸4 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/part_rank.txt
+DR.txt2vec——尺寸1 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/part_chose.txt
+DR.txt2vec——尺寸9 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/meal.txt
+DR.txt2vec——尺寸2 1
+RN_Mul_P0--机器正位运行-Front！！！
+RN_Mul_P0--P0-------结束！！！
+RN_Mul_P1------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------！！！！
+RN_Mul_P1------------点云读取----------！！！！
+RN_Mul_P1------- Read point success......
+RN_Mul_P1------------P1,读取结束----------！！！！
+RN_Mul_P2------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------！！！！
+RN_Mul_P2--P2-------开始......
+RN_Mul_P2--修改后的seg_v_min&seg_v_min:40, 280, 0
+RN_Mul_P2--num_nan：42821
+RN_Mul_P2------------pc_z_min: 633
+RN_Mul_P2------------深度点云分割:633, 783
+RN_Mul_P2------------点云分割结束、生成掩膜矩阵---------！！！！！！！！
+PP.Gen_Line_LL__SL——L_LL_set-num140
+PP.Gen_Line_LL__SL——L_SL_set-num140
+PP.Loca_line_cut——-------------降噪分割--------------！！！！！！
+PP.Loca_line_cut——L_LL L_SL 位置: 90, 230
+PP.Loca_line_cut——L_LL L_SL 长度: 140, 140
+PP.Gen_Line_LL__SL——Sel_L_LL-num139
+PP.Gen_Line_LL__SL——Sel_L_SL-num139
+ L_LL-num: 139
+ L_SL-num: 139
+PP.Denoise_Seg——-------------降噪分割--------------！！！！！！
+PP.Denoise_Seg——-------------X梯度--------------！！！！！！
+PP.Denoise_Seg——-------------Y梯度--------------！！！！！！
+PP.Denoise_Seg——-------------XY合并--------------！！！！！！
+RN_Mul_P2------------人体边界处理----------！！！！！！！！
+RN_Mul_P2------------P2结束----------！！！！
+RN_Mul_P3------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------！！！！
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_All.txt
+DR.txt2vec——尺寸8 1
+
+ DR.txt2vec——文件读取
+
+ DR.txt2vec——文件读取
+RN_Mul_P3--正前方运行套餐.......20
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/SPT/SPT_TRA/M_New_F_SpT_B0_R.txt
+DR.txt2vec——尺寸10691 2
+RN_Mul_P3--正前方运行套餐.......20_1——（0左）：
+RN_Mul_P3-c_v、c_u、len_L、len_S160,120,140,190
+RN_Mul_P3-Sp_a:0
+RN_Mul_P3-Sp_a k_L k_S a1 b1: 0, 0.856015, 0.856015, 0, 0.856015
+Mov_U: 0
+缩放比例L_LL0: 90,50
+缩放比例L_LLe: 90,188
+缩放比例L_SL0: 23050,
+缩放比例L_SLe: 230,188
+ad_V_all:4
+mul_V_all:1
+mul_U_all:1
+mul_U_all_acu:1
+VUA.ad_trace——maked!!!!!! 
+VUA.ad_trace——maked!!!!!! 
+RN_Mul_P3--旋转伸缩!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+VUA.Pixel_Cut——in_cut: 3383
+VUA.Pixel_Cut——out_cut: 3375
+VUA.Pixel_Cut——maked!!!!!! 
+RN_Mul_P3--Pixel_Cut!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+VUA.Con_VU_EH——---done!!!!!!
+RN_Mul_P3--衔接首尾轨迹!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+VUA.Pixel_Cut——in_cut: 3383
+VUA.Pixel_Cut——out_cut: 3375
+VUA.Pixel_Cut——maked!!!!!! 
+RN_Mul_P3---去除无效点位成功！！！
+RN_Mul_P3--P_all_out-num: 5366
+RN_Mul_P3--P_part_out-num: 3375
+RN_Mul_P3--------------save P_all_out.txt ......
+FS.Save_Data——------Data--Saving......
+FS.Save_Data——Data:5366
+FS.Save_Data——--------数据清空 准备写入.....
+FS.Save_Data——-------Data---Saving Done!!!!!!
+RN_Mul_P3--------------save P_all_out.txt done!!!!!!
+RN_Mul_P3-------部位轨迹-------imwrite(png_Tra_part, body_mask0)    done!!!!!!
+RN_Mul_P3--------全部轨迹------imwrite(png_Tra_all, body_mask0)    done!!!!!!
+RN_Mul_P3--P3------------------ok

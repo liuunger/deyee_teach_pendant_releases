@@ -1,0 +1,20 @@
+﻿Deyee 示教器 Windows x64 交付包 — 启动前必读
+=================================================
+
+1. 真机联调前，必须补两个文件（第三方运行时，本包未随附）：
+     app\OpenNI2.dll
+     app\OpenNI2\Drivers\orbbec.dll
+   来源：任意已安装 Orbbec/Astra 驱动的 Windows 机器的 OpenNI2 安装目录。
+   缺少 OpenNI2.dll 时，程序无法启动（静态导入）。
+
+2. 只想先看界面：把 ui-only\OpenNI2.dll 复制到 app\OpenNI2.dll。
+   相机页会提示“未找到设备”，其余页面正常；真机采集前必须换回官方 DLL。
+
+3. 真机：双击 run.bat 启动（脚本会自动切到 app 目录）。不要直接双击 exe。
+   只想先看界面：双击 run-ui-only.bat（缺少官方 DLL 时会自动放入空实现）。
+
+4. 视觉数据：把视觉服务的 data/ 放到 app\deyee_vision_system\，
+   或设置环境变量 DEYEE_VISION_ROOT 指向视觉仓根目录。
+   config\vision_setting.json 已随包提供。
+
+5. 构建方法、目录结构、验证状态见 DEPLOY.md。
