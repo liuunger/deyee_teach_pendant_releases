@@ -2,12 +2,13 @@
 
 > 本仓存放构建好的双平台交付包（**解压目录，不含 zip**），不放源码。
 > 源码、构建脚本与开发说明见主仓 `deyee_teach_pendant`。
+> 仓库为私有，需授权访问。
 
 ## 版本列表
 
-| 版本 | 平台 | 交付目录 |
-|------|------|----------|
-| [2026-12-08.3](releases/2026-12-08.3/) | Windows x64 + Linux x86_64 | `releases/2026-12-08.3/` |
+| 版本 | 平台 | 交付目录 | 源提交 |
+|------|------|----------|--------|
+| [2026-12-08.3](releases/2026-12-08.3/) | Windows x64 + Linux x86_64 | `releases/2026-12-08.3/` | `40a0c5e5`（master） |
 
 ## 快速开始
 
@@ -29,6 +30,11 @@ cd releases/2026-12-08.3/linux-x64
 Linux 版的 Qt / OpenCV / fmt 使用系统依赖，包内已带 OpenNI2；
 系统依赖清单见 [docs/DEPLOY-LINUX.md](docs/DEPLOY-LINUX.md)。
 
+## 相机配置
+
+包内 `deyee_vision_system/config/vision_setting.json` 已包含
+`orbbec_gemini_305` / `orbbec_gemini_336L`。
+
 ## 版本记录
 
 见 [CHANGELOG.md](CHANGELOG.md)。
@@ -37,6 +43,7 @@ Linux 版的 Qt / OpenCV / fmt 使用系统依赖，包内已带 OpenNI2；
 
 - 交付内容由主仓 `deyee_teach_pendant` 构建，以解压目录形式存放，不提供 zip；
   版本目录下的 `BUILD-INFO.txt` 记录对应源提交与构建时间。
+- 版本目录内另有 `README-FIRST.txt`、`DEPLOY-LINUX.md`、`DEPLOY-WINDOWS.md`。
 - 仅用于配套硬件，不构成通用软件分发。
 - 修改本仓内文件不会影响源码；问题与需求请回主仓反馈。
 - 平台部署细节：
