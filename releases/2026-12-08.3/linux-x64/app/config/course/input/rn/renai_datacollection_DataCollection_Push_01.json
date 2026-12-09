@@ -1,0 +1,24 @@
+{
+    "course": {
+        "datacollection": {
+            "language": ["在{部位}沿直线匀速推压", "贴着{部位}表面匀速直线推压", "沿{部位}自一端向另一端匀速推压", "在{部位}直线向前匀速推"],
+            "site": "背部",
+            "technique": "推"
+        },
+        "input_type": "pixel",
+        "machine": "rn",
+        "name": "renai_datacollection_DataCollection_Push_01",
+        "segments": [
+            {
+                "number_repeat": 1,
+                "point_refs": [
+                    [60.0, 120.0],
+                    [230.0, 120.0]
+                ],
+                "technique": "datacollection",
+                "type": "path"
+            }
+        ]
+    },
+    "version": 1
+}

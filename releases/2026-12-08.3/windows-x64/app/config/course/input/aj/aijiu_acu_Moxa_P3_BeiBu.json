@@ -1,0 +1,66 @@
+{
+    "course": {
+        "input_type": "acu",
+        "machine": "aj",
+        "name": "aijiu_acu_Moxa_P3_BeiBu",
+        "recognition": {
+            "head_direction": "auto",
+            "view": "back"
+        },
+        "segments": [
+            {
+                "point_refs": [
+                    "GV14",
+                    "BL13_L",
+                    "GV9",
+                    "BL18_L",
+                    "GV4",
+                    "BL18_R",
+                    "BL13_R"
+                ],
+                "technique": "Rotary_Moxibustio",
+                "time": 1,
+                "type": "point"
+            },
+            {
+                "point_refs": [
+                    "GV14",
+                    "BL13_L",
+                    "GV9",
+                    "BL18_L",
+                    "GV4",
+                    "BL18_R",
+                    "BL13_R"
+                ],
+                "technique": "Meridian_Moxibustio",
+                "time": 13,
+                "type": "path"
+            },
+            {
+                "point_refs": [
+                    "GV14",
+                    "GV9",
+                    "GV4"
+                ],
+                "technique": "Sparrow-Peck Moxibustion",
+                "time": 2,
+                "type": "point"
+            },
+            {
+                "point_refs": [
+                    "GV14",
+                    "BL13_L",
+                    "GV9",
+                    "BL18_L",
+                    "GV4",
+                    "BL13_R",
+                    "BL18_R"
+                ],
+                "technique": "Meridian_Moxibustio",
+                "time": 14,
+                "type": "path"
+            }
+        ]
+    },
+    "version": 1
+}

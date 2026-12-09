@@ -1,0 +1,27 @@
+{
+    "course": {
+        "datacollection": {
+            "language": ["在{部位}横向往复搓动", "在{部位}左右来回搓", "沿{部位}横向小幅往复摩擦", "在{部位}横向来回搓动"],
+            "site": "背部",
+            "technique": "往复"
+        },
+        "input_type": "pixel",
+        "machine": "rn",
+        "name": "renai_datacollection_DataCollection_Rub_01",
+        "segments": [
+            {
+                "number_repeat": 1,
+                "point_refs": [
+                    [60.0, 110.0],
+                    [110.0, 110.0],
+                    [172.0, 110.0],
+                    [210.0, 110.0],
+                    [230.0, 110.0]
+                ],
+                "technique": "datacollection",
+                "type": "point"
+            }
+        ]
+    },
+    "version": 1
+}
