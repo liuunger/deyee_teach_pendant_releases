@@ -1,0 +1,9 @@
+source repo:   deyee_teach_pendant
+source commit: 918095b10d511a1ffdc2048c37eec779a924b40c
+source branch: test_course_analysis
+build date:    2026-11-19
+platforms:     windows-x64, linux-x86_64
+builder:       tools/build_win64.sh + tools/build_linux64.sh
+package:       deyee_teach_pendant_20261119.zip
+notes:         Windows 真机需自行提供官方 OpenNI2.dll 与 Astra 驱动；
+               两平台均未在真机环境完成冒烟测试。
