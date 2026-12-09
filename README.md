@@ -8,7 +8,6 @@
 | 版本 | 平台 | 交付包 |
 |------|------|--------|
 | [2026-12-08.3](releases/2026-12-08.3/) | Windows x64 + Linux x86_64 | `deyee_teach_pendant_20261208.zip` |
-| [2026-11-19](releases/2026-11-19/) | Windows x64 + Linux x86_64 | `deyee_teach_pendant_20261119.zip` |
 
 ## 快速开始
 
