@@ -8,7 +8,7 @@
 
 | 版本 | 平台 | 交付目录 | 源提交 |
 |------|------|----------|--------|
-| [2026-12-17.2](releases/2026-12-17.2/) | Linux x86_64（deyee / bit 双版本） | `releases/2026-12-17.2/` | `290c5672`（master） |
+| [2026-12-17.2](releases/2026-12-17.2/) | Linux x86_64（单版本） | `releases/2026-12-17.2/` | `9fd7daf3`（master） |
 | [2026-12-17](releases/2026-12-17/) | Linux x86_64 | `releases/2026-12-17/` | `020748a2`（master） |
 | [2026-12-08.3](releases/2026-12-08.3/) | Windows x64 + Linux x86_64 | `releases/2026-12-08.3/` | `40a0c5e5`（master） |
 
@@ -25,12 +25,12 @@
 ### Linux x86_64
 
 ```bash
-cd releases/2026-12-17.2/linux-x64-deyee   # 或 linux-x64-bit
+cd releases/2026-12-17.2/linux-x64
 ./run.sh
 ```
 
-`linux-x64-deyee` 默认读相对 exe 的 `deyee_vision_system/`；`linux-x64-bit` 默认读
-`bit_vision_system/`（同级 / 上一级 / 上两级自动查找）。3D 页信息面板显示当前服务端地址，
+单一版本不区分 deyee / bit：自动探测相对 exe 的 `deyee_vision_system/` 与 `bit_vision_system/`；
+状态栏显示当前「服务端地址」，点「选择视觉目录…」切换并持久化到 `config/vision_root.json`。
 点「选择…」可切换视觉根目录（保存到 `config/vision_root.json`，当前页立即生效、其余页面重启生效）。
 
 Linux 版的 Qt / OpenCV / fmt 使用系统依赖，包内已带 OpenNI2；
@@ -38,8 +38,8 @@ Linux 版的 Qt / OpenCV / fmt 使用系统依赖，包内已带 OpenNI2；
 
 ## 相机配置
 
-- `2026-12-17.2`：双版本各带对应视觉配置：`app/deyee_vision_system/config/vision_setting.json`
-  与 `app/bit_vision_system/config/vision_setting.json`；按相对目录解析，不写死绝对路径。
+- `2026-12-17.2`：单版本；自动探测 `deyee_vision_system` / `bit_vision_system` 或由状态栏选择目录
+  （`config/vision_root.json`）；包内配置占位 `app/deyee_vision_system/config/vision_setting.json`。
 - `2026-12-17`：包内视觉配置位于 `app/bit_vision_system/config/vision_setting.json`；
   程序默认视觉根目录已切换为 `bit_vision_system`。
 - `2026-12-08.3`：包内 `deyee_vision_system/config/vision_setting.json` 已包含
