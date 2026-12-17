@@ -30,7 +30,8 @@ cd releases/2026-12-17.2/linux-x64-deyee   # 或 linux-x64-bit
 ```
 
 `linux-x64-deyee` 默认读相对 exe 的 `deyee_vision_system/`；`linux-x64-bit` 默认读
-`bit_vision_system/`（同级 / 上一级 / 上两级自动查找）。
+`bit_vision_system/`（同级 / 上一级 / 上两级自动查找）。3D 页信息面板显示当前服务端地址，
+点「选择…」可切换视觉根目录（保存到 `config/vision_root.json`，当前页立即生效、其余页面重启生效）。
 
 Linux 版的 Qt / OpenCV / fmt 使用系统依赖，包内已带 OpenNI2；
 系统依赖清单见 [docs/DEPLOY-LINUX.md](docs/DEPLOY-LINUX.md)。
