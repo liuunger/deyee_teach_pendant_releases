@@ -1,5 +1,5 @@
 source repo:   deyee_teach_pendant
-source commit: 290c56725869cb99c609526a4b0651703b8520a7
+source commit: 3c377357b14ca4089c57f5c6ca1b5d4c8573aec7
 source branch: master
 build date:    2026-12-17.2
 platforms:     linux-x86_64 (deyee / bit 两个版本)
