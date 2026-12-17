@@ -1,5 +1,15 @@
 # 变更记录
 
+## 2026-12-17.2
+
+- 变更：视觉根目录改为相对地址解析，去掉编译期绝对默认路径；按 `VISION_DIR_NAME` 分别编译
+  `deyee_vision_system` 与 `bit_vision_system` 两个版本（exe 同级/上一级/上两级自动查找）。
+- 新增：3D 页底栏「视觉目录…」按钮，可手动选择目录并持久化到 `config/vision_root.json`
+  （优先保存相对 exe 的相对路径），重启后所有页面生效；环境变量 `DEYEE_VISION_ROOT` 仍可临时覆盖。
+- 打包：运行时 `config/vision_root.json` 不进入交付包。
+- 交付：`releases/2026-12-17.2/`，含 `linux-x64-deyee/` 与 `linux-x64-bit/` 两个 Linux 目录
+  （源提交 `290c5672`，master）。
+
 ## 2026-12-17
 
 - 变更：视觉根目录默认切换为 `bit_vision_system`——`deyee::visionRoot()` 候选目录与

@@ -1,0 +1,70 @@
+META_R7R_P0------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------！！！！
+META_R7R_P0------------------------------存储日志---------------------------------
+ 
+META_R7R_P0--算法版本：META_R7R_2025.04.23.01_Rele
+AL.DelLog——检查日志长度...... 
+AL.DelLog——****** 剔除无效文件名字：.
+AL.DelLog——****** 剔除无效文件名字：..
+AL.DelLog——@@@@有效文件名：  META_R7R_AlgoLog-2025-4-24-15-40-15.txt —— 1
+AL.DelLog——@@@@有效文件名：  META_R7R_AlgoLog-2025-4-24-15-51-13.txt —— 2
+AL.DelLog——@@@@有效文件名：  META_R7R_AlgoLog-2025-4-24-16-0-55.txt —— 3
+AL.DelLog——@@@@有效文件名：  META_R7R_AlgoLog-2025-4-24-16-48-17.txt —— 4
+AL.DelLog——@@@@有效文件名：  META_R7R_AlgoLog-2025-4-24-16-50-41.txt —— 5
+AL.DelLog——@@@@有效文件名：  META_R7R_AlgoLog-2025-4-24-16-51-56.txt —— 6
+AL.DelLog——@@@@有效文件名：  META_R7R_AlgoLog-2025-5-6-14-44-12.txt —— 7
+AL.DelLog——@@@@有效文件名：  META_R7R_AlgoLog-2025-5-6-14-46-15.txt —— 8
+AL.DelLog——@@@@有效文件名：  META_R7R_AlgoLog-2025-5-6-14-49-23.txt —— 9
+AL.DelLog——@@@@有效文件名：  META_R7R_AlgoLog-2025-5-6-14-53-15.txt —— 10
+AL.DelLog——@@@@有效文件名：  META_R7R_AlgoLog-2025-5-6-15-7-2.txt —— 11
+AL.DelLog——@@@@有效文件名：  META_R7R_AlgoLog-2025-5-6-15-17-24.txt —— 12
+AL.DelLog——@@@@有效文件名：  META_R7R_AlgoLog-2025-5-6-15-19-39.txt —— 13
+AL.DelLog——@@@@有效文件名：  META_R7R_AlgoLog-2025-5-6-15-28-31.txt —— 14
+AL.DelLog——@@@@有效文件名：  META_R7R_AlgoLog-2025-6-5-14-23-31.txt —— 15
+AL.DelLog——@@@@有效文件名：  META_R7R_AlgoLog-2025-6-5-14-28-13.txt —— 16
+AL.DelLog——---------------------------
+
+AL.DelLog——删除多余日志!!!! 上限为：16/15
+AL.DelLog——delete_file：/sdcard/dy/META_R7R_Log/META_R7R_AlgoLog-2025-4-24-15-40-15.txt
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/mode.txt
+DR.txt2vec——尺寸3 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/part_rank.txt
+DR.txt2vec——尺寸1 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/part_chose.txt
+DR.txt2vec——尺寸9 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/meal.txt
+DR.txt2vec——尺寸2 1
+META_R7R_P0--机器正位运行-Front！！！
+META_R7R_P0--P0-------结束！！！
+META_R7R_P1------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------！！！！
+META_R7R_P1------------点云读取----------！！！！
+META_R7R_P1------- Read point success......
+META_R7R_P1------------P1,读取结束----------！！！！
+META_R7R_P2------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------！！！！
+META_R7R_P2--P2-------开始......
+META_R7R_P2--修改后的seg_v_min&seg_v_min:40, 280, 0
+META_R7R_P2--num_nan：54657
+META_R7R_P2------------pc_z_min: 467
+META_R7R_P2------------深度点云分割:467, 617
+META_R7R_P2------------点云分割结束、生成掩膜矩阵---------！！！！！！！！
+PP.Gen_Line_LL__SL——L_LL_set-num140, 90
+PP.Gen_Line_LL__SL——L_SL_set-num140, 230
+PP.Loca_line_cut——L_LL L_SL 位置: 90, 230
+PP.Loca_line_cut——L_LL L_SL 长度: 23, 0
+PP.Gen_Line_LL__SL——Sel_L_LL-num125
+PP.Gen_Line_LL__SL——Sel_L_SL-num0
+ L_LL-num: 125
+ L_SL-num: 0
+PP.Denoise_Seg——-------------降噪分割--------------！！！！！！
+PP.Denoise_Seg——-------------X梯度--------------！！！！！！
+PP.Denoise_Seg——-------------Y梯度--------------！！！！！！
+PP.Denoise_Seg——-------------XY合并--------------！！！！！！
+META_R7R_P2------------人体边界处理----------！！！！！！！！
+(META_R7R_P2-0002): L_SL（肩部），存在比该位置高的物体（150mm以上），请检查是否有遮挡，调整位置！！

@@ -1,0 +1,12 @@
+name=默认_自定义
+SELECT_PARTS=1
+ad_All=0,0,0,0,0,0,1,1
+ad_Loin_C=0,0,0,0,0
+ad_shoulder_LC=0,0,0,0,0
+ad_shoulder_RC=0,0,0,0,0
+ad_Loin_8=0,0,0,5,0
+ad_shoulder_8=0,0,0,5,0
+ad_Line_L=0,0,0,0,0
+ad_Line_L_i=0,0,0,0,0
+ad_Line_R=0,0,0,0,0
+ad_Line_R_i=0,0,0,0,0

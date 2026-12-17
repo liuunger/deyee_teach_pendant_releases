@@ -1,0 +1,44 @@
+{
+    "course": {
+        "input_type": "acu",
+        "machine": "aj",
+        "name": "aijiu_acu_Moxa_Back_WenShen",
+        "recognition": {
+            "head_direction": "auto",
+            "view": "back"
+        },
+        "segments": [
+            {
+                "point_refs": ["GV4", "BL23_L", "BL23_R", "BL52_L", "BL52_R"],
+                "technique": "Suspended_Moxibustio",
+                "time": 3,
+                "type": "point"
+            },
+            {
+                "point_refs": ["GV4", "BL23_L", "BL23_R", "BL52_L", "BL52_R"],
+                "technique": "Sparrow-Peck Moxibustion",
+                "time": 2,
+                "type": "point"
+            },
+            {
+                "point_refs": ["GV4", "BL23_L", "BL23_R", "BL52_L", "BL52_R"],
+                "technique": "Recoprocal_Moxibustio",
+                "time": 2,
+                "type": "point"
+            },
+            {
+                "point_refs": ["GV4", "BL23_L", "BL23_R", "BL52_L", "BL52_R"],
+                "technique": "Rotary_Moxibustio",
+                "time": 3,
+                "type": "point"
+            },
+            {
+                "point_refs": ["GV4", "BL23_L", "BL23_R", "BL52_L", "BL52_R"],
+                "technique": "Meridian_Moxibustio",
+                "time": 12,
+                "type": "path"
+            }
+        ]
+    },
+    "version": 1
+}

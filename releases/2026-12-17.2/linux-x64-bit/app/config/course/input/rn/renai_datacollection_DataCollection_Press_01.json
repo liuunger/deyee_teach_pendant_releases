@@ -1,0 +1,27 @@
+{
+    "course": {
+        "datacollection": {
+            "language": ["在{部位}定点垂直按压", "按住{部位}原位缓慢压入", "在{部位}定点向下按压入", "在{部位}原地缓慢下压"],
+            "site": "背部",
+            "technique": "按压"
+        },
+        "input_type": "pixel",
+        "machine": "rn",
+        "name": "renai_datacollection_DataCollection_Press_01",
+        "segments": [
+            {
+                "number_repeat": 1,
+                "point_refs": [
+                    [60.0, 80.0],
+                    [110.0, 80.0],
+                    [172.0, 80.0],
+                    [210.0, 80.0],
+                    [230.0, 80.0]
+                ],
+                "technique": "datacollection",
+                "type": "point"
+            }
+        ]
+    },
+    "version": 1
+}

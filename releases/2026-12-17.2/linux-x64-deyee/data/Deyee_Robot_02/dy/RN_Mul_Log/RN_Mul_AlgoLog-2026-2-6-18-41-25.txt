@@ -1,0 +1,1322 @@
+RN_Mul_P0------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------！！！！
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/cal_data/M_C2T.txt
+DR.txt2vec——尺寸4 4
+
+ DR.txt2vec——文件读取
+RN_Mul_P0------------------------------存储日志---------------------------------
+ 
+RN_Mul_P0--算法版本：RN_Mul_H3_2026.01.06.01
+AL.DelLog——检查日志长度...... 
+AL.DelLog——****** 剔除无效文件名字：.
+AL.DelLog——****** 剔除无效文件名字：..
+AL.DelLog——@@@@有效文件名：  RN_Mul_AlgoLog-2026-1-16-15-27-35.txt —— 1
+AL.DelLog——@@@@有效文件名：  RN_Mul_AlgoLog-2026-2-6-10-34-42.txt —— 2
+AL.DelLog——@@@@有效文件名：  RN_Mul_AlgoLog-2026-2-6-10-43-44.txt —— 3
+AL.DelLog——@@@@有效文件名：  RN_Mul_AlgoLog-2026-2-6-14-25-29.txt —— 4
+AL.DelLog——@@@@有效文件名：  RN_Mul_AlgoLog-2026-2-6-14-48-57.txt —— 5
+AL.DelLog——@@@@有效文件名：  RN_Mul_AlgoLog-2026-2-6-15-14-13.txt —— 6
+AL.DelLog——@@@@有效文件名：  RN_Mul_AlgoLog-2026-2-6-18-41-25.txt —— 7
+AL.DelLog——---------------------------
+
+AL.DelLog——删除多余日志!!!! 上限为：7/15
+当前相机像素：width: 320/height: 240
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/Spin_param.txt
+DR.txt2vec——尺寸1 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/mode.txt
+DR.txt2vec——尺寸4 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/part_rank.txt
+DR.txt2vec——尺寸1 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/part_chose.txt
+DR.txt2vec——尺寸9 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/meal.txt
+DR.txt2vec——尺寸2 1
+RN_Mul_P0--机器正位运行-Front！！！
+RN_Mul_P0--P0-------结束！！！
+RN_Mul_P1------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------！！！！
+RN_Mul_P1------------点云读取----------！！！！
+RN_Mul_P1------- Read point success......
+RN_Mul_P1------------P1,读取结束----------！！！！
+RN_Mul_P2------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------！！！！
+RN_Mul_P2--P2-------开始......
+RN_Mul_P2--修改后的seg_v_min&seg_v_min:40, 135, -145
+RN_Mul_P2--num_nan：64264
+RN_Mul_P2------------pc_z_min: 566
+RN_Mul_P2------------深度点云分割:566, 716
+RN_Mul_P2------------点云分割结束、生成掩膜矩阵---------！！！！！！！！
+PP.Gen_Line_LL__SL——L_LL_set-num140
+PP.Gen_Line_LL__SL——L_SL_set-num140
+PP.Loca_line_cut——-------------降噪分割--------------！！！！！！
+PP.Loca_line_cut——L_LL L_SL 位置: 90, 85
+PP.Loca_line_cut——L_LL L_SL 长度: 98, 112
+PP.Gen_Line_LL__SL——Sel_L_LL-num97
+PP.Gen_Line_LL__SL——Sel_L_SL-num119
+ L_LL-num: 97
+ L_SL-num: 119
+PP.Denoise_Seg——-------------降噪分割--------------！！！！！！
+PP.Denoise_Seg——-------------X梯度--------------！！！！！！
+PP.Denoise_Seg——-------------Y梯度--------------！！！！！！
+PP.Denoise_Seg——-------------XY合并--------------！！！！！！
+RN_Mul_P2------------人体边界处理----------！！！！！！！！
+RN_Mul_P2------------P2结束----------！！！！
+RN_Mul_P3------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------！！！！
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_All.txt
+DR.txt2vec——尺寸8 1
+
+ DR.txt2vec——文件读取
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/acu_vu_zheng.txt
+DR.txt2vec——尺寸122 2
+RN_Mul_P3--旧套餐：0,4
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Line_L.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Line_L_i.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Line_R.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Line_R_i.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Loin_8.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_shoulder_8.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Loin_C.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_shoulder_LC.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_shoulder_RC.txt
+DR.txt2vec——尺寸5 1
+RN_Mul_P3--腰线L_LL中心点：90,120
+RN_Mul_P3--肩线L_SL1/3中心点：85,108,43
+RN_Mul_P3--肩线L_SL2/3中心点：85,147,43
+RN_Mul_P3----肩部圈-L半径：7,25
+RN_Mul_P3----肩部圈-R半径：7,25
+RN_Mul_P3--PC_L90，121，34
+RN_Mul_P3--PC_S85，129，42
+RN_Mul_P3--P_LO----------------------①----------------------[0]0
+RN_Mul_P3--P_LO-------------------------00
+RN_Mul_P3--P_LO-----腹部圈---缩小跨度半径---------
+VUT.Gen_cir_center——Gen_cir_center---1
+VUT.Gen_cir_center——Gen_cir_center---2
+m_vu8,11
+VUT.Gen_cir_center——腹部内收Gen_cir_center---3
+VUT.Gen_cir_center——trace_cir_c_VU---maked!!!!!
+ 
+RN_Mul_P3--O_LC: 76
+RN_Mul_P3--P_LO-------------------------01
+RN_Mul_P3--P_LO-------------------------02
+VUT.Gen_cir_vu——半径: 23
+VUT.Gen_cir_vu——cir_q1: 37
+VUT.Gen_cir_vu——CIR_NUM: 148
+VUT.Gen_cir_vu——圆圈完成！-------------------------------------------------
+RN_Mul_P3--P_LO-------------------------03
+RN_Mul_P3--P_LO-------------------------04
+RN_Mul_P3--P_LO-------------------------05
+RN_Mul_P3--P_LO-------------------------06
+RN_Mul_P3--P_LO-------------------------07
+RN_Mul_P3--P_LO——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+RN_Mul_P3--P_S0_L----------------------②----------------------[1]0
+RN_Mul_P3--P_S0_L——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+RN_Mul_P3--P_S0_R----------------------③----------------------[2]0
+RN_Mul_P3--P_S0_R——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+RN_Mul_P3--P_L8------------------------④----------------------[3]0
+RN_Mul_P3--P_L8——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+RN_Mul_P3--P_S8--------------------------⑤--------------------[4]0
+RN_Mul_P3--P_S8——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+RN_Mul_P3--P_LL------------------------⑥----------------------[5]0
+RN_Mul_P3--P_LL——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+RN_Mul_P3--P_LL_i-----------------------⑦---------------------[6]0
+RN_Mul_P3--P_LL_i——did!!!!!!!!!!
+RN_Mul_P3--P_RL-------------------------⑧---------------------[7]0
+RN_Mul_P3--P_RL——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+RN_Mul_P3--P_RL_i-----------------------⑨---------------------[8]0
+RN_Mul_P3--P_RL_i——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+RN_Mul_P3---轨迹衔接-!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+VUT.Rank_VU——Rank_VU---maked!!!!!! 
+ 
+RN_Mul_P3--衔接最后一个部分轨迹!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ad_V_all:0
+mul_V_all:1
+mul_U_all:1
+mul_U_all_acu:1
+VUA.ad_trace——maked!!!!!! 
+VUA.ad_trace——maked!!!!!! 
+RN_Mul_P3--旋转伸缩!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+VUA.Pixel_Cut——in_cut: 801
+VUA.Pixel_Cut——out_cut: 801
+VUA.Pixel_Cut——maked!!!!!! 
+RN_Mul_P3--Pixel_Cut!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+VUA.Con_VU_EH——---done!!!!!!
+RN_Mul_P3--衔接首尾轨迹!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+VUA.Pixel_Cut——in_cut: 801
+VUA.Pixel_Cut——out_cut: 801
+VUA.Pixel_Cut——maked!!!!!! 
+RN_Mul_P3---去除无效点位成功！！！
+RN_Mul_P3--P_all_out-num: 783
+RN_Mul_P3--P_part_out-num: 801
+RN_Mul_P3--------------save P_all_out.txt ......
+FS.Save_Data——------Data--Saving......
+FS.Save_Data——Data:783
+FS.Save_Data——--------数据清空 准备写入.....
+FS.Save_Data——-------Data---Saving Done!!!!!!
+RN_Mul_P3--------------save P_all_out.txt done!!!!!!
+RN_Mul_P3-------部位轨迹-------imwrite(png_Tra_part, body_mask0)    done!!!!!!
+RN_Mul_P3--------全部轨迹------imwrite(png_Tra_all, body_mask0)    done!!!!!!
+RN_Mul_P3--P3------------------ok
+RN_Mul_P3------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------！！！！
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_All.txt
+DR.txt2vec——尺寸8 1
+
+ DR.txt2vec——文件读取
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/acu_vu_zheng.txt
+DR.txt2vec——尺寸122 2
+RN_Mul_P3--旧套餐：0,4
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Line_L.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Line_L_i.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Line_R.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Line_R_i.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Loin_8.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_shoulder_8.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Loin_C.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_shoulder_LC.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_shoulder_RC.txt
+DR.txt2vec——尺寸5 1
+RN_Mul_P3--腰线L_LL中心点：90,120
+RN_Mul_P3--肩线L_SL1/3中心点：85,108,43
+RN_Mul_P3--肩线L_SL2/3中心点：85,147,43
+RN_Mul_P3----肩部圈-L半径：7,25
+RN_Mul_P3----肩部圈-R半径：7,25
+RN_Mul_P3--PC_L90，121，34
+RN_Mul_P3--PC_S85，129，42
+RN_Mul_P3--P_LO----------------------①----------------------[0]0
+RN_Mul_P3--P_LO-------------------------00
+RN_Mul_P3--P_LO-----腹部圈---缩小跨度半径---------
+VUT.Gen_cir_center——Gen_cir_center---1
+VUT.Gen_cir_center——Gen_cir_center---2
+m_vu8,11
+VUT.Gen_cir_center——腹部内收Gen_cir_center---3
+VUT.Gen_cir_center——trace_cir_c_VU---maked!!!!!
+ 
+RN_Mul_P3--O_LC: 76
+RN_Mul_P3--P_LO-------------------------01
+RN_Mul_P3--P_LO-------------------------02
+VUT.Gen_cir_vu——半径: 23
+VUT.Gen_cir_vu——cir_q1: 37
+VUT.Gen_cir_vu——CIR_NUM: 148
+VUT.Gen_cir_vu——圆圈完成！-------------------------------------------------
+RN_Mul_P3--P_LO-------------------------03
+RN_Mul_P3--P_LO-------------------------04
+RN_Mul_P3--P_LO-------------------------05
+RN_Mul_P3--P_LO-------------------------06
+RN_Mul_P3--P_LO-------------------------07
+RN_Mul_P3--P_LO——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+RN_Mul_P3--P_S0_L----------------------②----------------------[1]0
+RN_Mul_P3--P_S0_L——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+RN_Mul_P3--P_S0_R----------------------③----------------------[2]0
+RN_Mul_P3--P_S0_R——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+RN_Mul_P3--P_L8------------------------④----------------------[3]0
+RN_Mul_P3--P_L8——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+RN_Mul_P3--P_S8--------------------------⑤--------------------[4]0
+RN_Mul_P3--P_S8——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+RN_Mul_P3--P_LL------------------------⑥----------------------[5]0
+RN_Mul_P3--P_LL——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+RN_Mul_P3--P_LL_i-----------------------⑦---------------------[6]0
+RN_Mul_P3--P_LL_i——did!!!!!!!!!!
+RN_Mul_P3--P_RL-------------------------⑧---------------------[7]0
+RN_Mul_P3--P_RL——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+RN_Mul_P3--P_RL_i-----------------------⑨---------------------[8]0
+RN_Mul_P3--P_RL_i——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+RN_Mul_P3---轨迹衔接-!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+VUT.Rank_VU——Rank_VU---maked!!!!!! 
+ 
+RN_Mul_P3--衔接最后一个部分轨迹!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ad_V_all:-11
+mul_V_all:1
+mul_U_all:1
+mul_U_all_acu:1
+VUA.ad_trace——maked!!!!!! 
+VUA.ad_trace——maked!!!!!! 
+RN_Mul_P3--旋转伸缩!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+VUA.Pixel_Cut——in_cut: 801
+VUA.Pixel_Cut——out_cut: 801
+VUA.Pixel_Cut——maked!!!!!! 
+RN_Mul_P3--Pixel_Cut!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+VUA.Con_VU_EH——---done!!!!!!
+RN_Mul_P3--衔接首尾轨迹!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+VUA.Pixel_Cut——in_cut: 801
+VUA.Pixel_Cut——out_cut: 801
+VUA.Pixel_Cut——maked!!!!!! 
+RN_Mul_P3---去除无效点位成功！！！
+RN_Mul_P3--P_all_out-num: 783
+RN_Mul_P3--P_part_out-num: 801
+RN_Mul_P3--------------save P_all_out.txt ......
+FS.Save_Data——------Data--Saving......
+FS.Save_Data——Data:783
+FS.Save_Data——--------数据清空 准备写入.....
+FS.Save_Data——-------Data---Saving Done!!!!!!
+RN_Mul_P3--------------save P_all_out.txt done!!!!!!
+RN_Mul_P3-------部位轨迹-------imwrite(png_Tra_part, body_mask0)    done!!!!!!
+RN_Mul_P3--------全部轨迹------imwrite(png_Tra_all, body_mask0)    done!!!!!!
+RN_Mul_P3--P3------------------ok
+RN_Mul_P3------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------！！！！
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_All.txt
+DR.txt2vec——尺寸8 1
+
+ DR.txt2vec——文件读取
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/acu_vu_zheng.txt
+DR.txt2vec——尺寸122 2
+RN_Mul_P3--旧套餐：0,4
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Line_L.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Line_L_i.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Line_R.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Line_R_i.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Loin_8.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_shoulder_8.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Loin_C.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_shoulder_LC.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_shoulder_RC.txt
+DR.txt2vec——尺寸5 1
+RN_Mul_P3--腰线L_LL中心点：90,120
+RN_Mul_P3--肩线L_SL1/3中心点：85,108,43
+RN_Mul_P3--肩线L_SL2/3中心点：85,147,43
+RN_Mul_P3----肩部圈-L半径：7,25
+RN_Mul_P3----肩部圈-R半径：7,25
+RN_Mul_P3--PC_L90，121，34
+RN_Mul_P3--PC_S85，129，42
+RN_Mul_P3--P_LO----------------------①----------------------[0]0
+RN_Mul_P3--P_LO-------------------------00
+RN_Mul_P3--P_LO-----腹部圈---缩小跨度半径---------
+VUT.Gen_cir_center——Gen_cir_center---1
+VUT.Gen_cir_center——Gen_cir_center---2
+m_vu8,11
+VUT.Gen_cir_center——腹部内收Gen_cir_center---3
+VUT.Gen_cir_center——trace_cir_c_VU---maked!!!!!
+ 
+RN_Mul_P3--O_LC: 76
+RN_Mul_P3--P_LO-------------------------01
+RN_Mul_P3--P_LO-------------------------02
+VUT.Gen_cir_vu——半径: 23
+VUT.Gen_cir_vu——cir_q1: 37
+VUT.Gen_cir_vu——CIR_NUM: 148
+VUT.Gen_cir_vu——圆圈完成！-------------------------------------------------
+RN_Mul_P3--P_LO-------------------------03
+RN_Mul_P3--P_LO-------------------------04
+RN_Mul_P3--P_LO-------------------------05
+RN_Mul_P3--P_LO-------------------------06
+RN_Mul_P3--P_LO-------------------------07
+RN_Mul_P3--P_LO——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+RN_Mul_P3--P_S0_L----------------------②----------------------[1]0
+RN_Mul_P3--P_S0_L——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+RN_Mul_P3--P_S0_R----------------------③----------------------[2]0
+RN_Mul_P3--P_S0_R——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+RN_Mul_P3--P_L8------------------------④----------------------[3]0
+RN_Mul_P3--P_L8——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+RN_Mul_P3--P_S8--------------------------⑤--------------------[4]0
+RN_Mul_P3--P_S8——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+RN_Mul_P3--P_LL------------------------⑥----------------------[5]0
+RN_Mul_P3--P_LL——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+RN_Mul_P3--P_LL_i-----------------------⑦---------------------[6]0
+RN_Mul_P3--P_LL_i——did!!!!!!!!!!
+RN_Mul_P3--P_RL-------------------------⑧---------------------[7]0
+RN_Mul_P3--P_RL——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+RN_Mul_P3--P_RL_i-----------------------⑨---------------------[8]0
+RN_Mul_P3--P_RL_i——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+RN_Mul_P3---轨迹衔接-!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+VUT.Rank_VU——Rank_VU---maked!!!!!! 
+ 
+RN_Mul_P3--衔接最后一个部分轨迹!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ad_V_all:-11
+mul_V_all:0.9
+mul_U_all:1
+mul_U_all_acu:1
+VUA.ad_trace——maked!!!!!! 
+VUA.ad_trace——maked!!!!!! 
+RN_Mul_P3--旋转伸缩!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+VUA.Pixel_Cut——in_cut: 801
+VUA.Pixel_Cut——out_cut: 801
+VUA.Pixel_Cut——maked!!!!!! 
+RN_Mul_P3--Pixel_Cut!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+VUA.Con_VU_EH——---done!!!!!!
+RN_Mul_P3--衔接首尾轨迹!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+VUA.Pixel_Cut——in_cut: 801
+VUA.Pixel_Cut——out_cut: 801
+VUA.Pixel_Cut——maked!!!!!! 
+RN_Mul_P3---去除无效点位成功！！！
+RN_Mul_P3--P_all_out-num: 766
+RN_Mul_P3--P_part_out-num: 801
+RN_Mul_P3--------------save P_all_out.txt ......
+FS.Save_Data——------Data--Saving......
+FS.Save_Data——Data:766
+FS.Save_Data——--------数据清空 准备写入.....
+FS.Save_Data——-------Data---Saving Done!!!!!!
+RN_Mul_P3--------------save P_all_out.txt done!!!!!!
+RN_Mul_P3-------部位轨迹-------imwrite(png_Tra_part, body_mask0)    done!!!!!!
+RN_Mul_P3--------全部轨迹------imwrite(png_Tra_all, body_mask0)    done!!!!!!
+RN_Mul_P3--P3------------------ok
+RN_Mul_P3------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------！！！！
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_All.txt
+DR.txt2vec——尺寸8 1
+
+ DR.txt2vec——文件读取
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/acu_vu_zheng.txt
+DR.txt2vec——尺寸122 2
+RN_Mul_P3--旧套餐：0,4
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Line_L.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Line_L_i.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Line_R.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Line_R_i.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Loin_8.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_shoulder_8.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Loin_C.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_shoulder_LC.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_shoulder_RC.txt
+DR.txt2vec——尺寸5 1
+RN_Mul_P3--腰线L_LL中心点：90,120
+RN_Mul_P3--肩线L_SL1/3中心点：85,108,43
+RN_Mul_P3--肩线L_SL2/3中心点：85,147,43
+RN_Mul_P3----肩部圈-L半径：7,25
+RN_Mul_P3----肩部圈-R半径：7,25
+RN_Mul_P3--PC_L90，121，34
+RN_Mul_P3--PC_S85，129，42
+RN_Mul_P3--P_LO----------------------①----------------------[0]0
+RN_Mul_P3--P_LO-------------------------00
+RN_Mul_P3--P_LO-----腹部圈---缩小跨度半径---------
+VUT.Gen_cir_center——Gen_cir_center---1
+VUT.Gen_cir_center——Gen_cir_center---2
+m_vu8,11
+VUT.Gen_cir_center——腹部内收Gen_cir_center---3
+VUT.Gen_cir_center——trace_cir_c_VU---maked!!!!!
+ 
+RN_Mul_P3--O_LC: 76
+RN_Mul_P3--P_LO-------------------------01
+RN_Mul_P3--P_LO-------------------------02
+VUT.Gen_cir_vu——半径: 23
+VUT.Gen_cir_vu——cir_q1: 37
+VUT.Gen_cir_vu——CIR_NUM: 148
+VUT.Gen_cir_vu——圆圈完成！-------------------------------------------------
+RN_Mul_P3--P_LO-------------------------03
+RN_Mul_P3--P_LO-------------------------04
+RN_Mul_P3--P_LO-------------------------05
+RN_Mul_P3--P_LO-------------------------06
+RN_Mul_P3--P_LO-------------------------07
+RN_Mul_P3--P_LO——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+RN_Mul_P3--P_S0_L----------------------②----------------------[1]0
+RN_Mul_P3--P_S0_L——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+RN_Mul_P3--P_S0_R----------------------③----------------------[2]0
+RN_Mul_P3--P_S0_R——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+RN_Mul_P3--P_L8------------------------④----------------------[3]0
+RN_Mul_P3--P_L8——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+RN_Mul_P3--P_S8--------------------------⑤--------------------[4]0
+RN_Mul_P3--P_S8——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+RN_Mul_P3--P_LL------------------------⑥----------------------[5]0
+RN_Mul_P3--P_LL——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+RN_Mul_P3--P_LL_i-----------------------⑦---------------------[6]0
+RN_Mul_P3--P_LL_i——did!!!!!!!!!!
+RN_Mul_P3--P_RL-------------------------⑧---------------------[7]0
+RN_Mul_P3--P_RL——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+RN_Mul_P3--P_RL_i-----------------------⑨---------------------[8]0
+RN_Mul_P3--P_RL_i——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+RN_Mul_P3---轨迹衔接-!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+VUT.Rank_VU——Rank_VU---maked!!!!!! 
+ 
+RN_Mul_P3--衔接最后一个部分轨迹!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ad_V_all:-18
+mul_V_all:0.9
+mul_U_all:1
+mul_U_all_acu:1
+VUA.ad_trace——maked!!!!!! 
+VUA.ad_trace——maked!!!!!! 
+RN_Mul_P3--旋转伸缩!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+VUA.Pixel_Cut——in_cut: 801
+VUA.Pixel_Cut——out_cut: 801
+VUA.Pixel_Cut——maked!!!!!! 
+RN_Mul_P3--Pixel_Cut!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+VUA.Con_VU_EH——---done!!!!!!
+RN_Mul_P3--衔接首尾轨迹!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+VUA.Pixel_Cut——in_cut: 801
+VUA.Pixel_Cut——out_cut: 801
+VUA.Pixel_Cut——maked!!!!!! 
+RN_Mul_P3---去除无效点位成功！！！
+RN_Mul_P3--P_all_out-num: 766
+RN_Mul_P3--P_part_out-num: 801
+RN_Mul_P3--------------save P_all_out.txt ......
+FS.Save_Data——------Data--Saving......
+FS.Save_Data——Data:766
+FS.Save_Data——--------数据清空 准备写入.....
+FS.Save_Data——-------Data---Saving Done!!!!!!
+RN_Mul_P3--------------save P_all_out.txt done!!!!!!
+RN_Mul_P3-------部位轨迹-------imwrite(png_Tra_part, body_mask0)    done!!!!!!
+RN_Mul_P3--------全部轨迹------imwrite(png_Tra_all, body_mask0)    done!!!!!!
+RN_Mul_P3--P3------------------ok
+RN_Mul_P3------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------！！！！
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_All.txt
+DR.txt2vec——尺寸8 1
+
+ DR.txt2vec——文件读取
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/acu_vu_zheng.txt
+DR.txt2vec——尺寸122 2
+RN_Mul_P3--旧套餐：0,4
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Line_L.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Line_L_i.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Line_R.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Line_R_i.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Loin_8.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_shoulder_8.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Loin_C.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_shoulder_LC.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_shoulder_RC.txt
+DR.txt2vec——尺寸5 1
+RN_Mul_P3--腰线L_LL中心点：90,120
+RN_Mul_P3--肩线L_SL1/3中心点：85,108,43
+RN_Mul_P3--肩线L_SL2/3中心点：85,147,43
+RN_Mul_P3----肩部圈-L半径：7,25
+RN_Mul_P3----肩部圈-R半径：7,25
+RN_Mul_P3--PC_L90，121，34
+RN_Mul_P3--PC_S85，129，42
+RN_Mul_P3--P_LO----------------------①----------------------[0]0
+RN_Mul_P3--P_LO-------------------------00
+RN_Mul_P3--P_LO-----腹部圈---缩小跨度半径---------
+VUT.Gen_cir_center——Gen_cir_center---1
+VUT.Gen_cir_center——Gen_cir_center---2
+m_vu8,11
+VUT.Gen_cir_center——腹部内收Gen_cir_center---3
+VUT.Gen_cir_center——trace_cir_c_VU---maked!!!!!
+ 
+RN_Mul_P3--O_LC: 76
+RN_Mul_P3--P_LO-------------------------01
+RN_Mul_P3--P_LO-------------------------02
+VUT.Gen_cir_vu——半径: 23
+VUT.Gen_cir_vu——cir_q1: 37
+VUT.Gen_cir_vu——CIR_NUM: 148
+VUT.Gen_cir_vu——圆圈完成！-------------------------------------------------
+RN_Mul_P3--P_LO-------------------------03
+RN_Mul_P3--P_LO-------------------------04
+RN_Mul_P3--P_LO-------------------------05
+RN_Mul_P3--P_LO-------------------------06
+RN_Mul_P3--P_LO-------------------------07
+RN_Mul_P3--P_LO——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+RN_Mul_P3--P_S0_L----------------------②----------------------[1]0
+RN_Mul_P3--P_S0_L——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+RN_Mul_P3--P_S0_R----------------------③----------------------[2]0
+RN_Mul_P3--P_S0_R——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+RN_Mul_P3--P_L8------------------------④----------------------[3]0
+RN_Mul_P3--P_L8——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+RN_Mul_P3--P_S8--------------------------⑤--------------------[4]0
+RN_Mul_P3--P_S8——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+RN_Mul_P3--P_LL------------------------⑥----------------------[5]0
+RN_Mul_P3--P_LL——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+RN_Mul_P3--P_LL_i-----------------------⑦---------------------[6]0
+RN_Mul_P3--P_LL_i——did!!!!!!!!!!
+RN_Mul_P3--P_RL-------------------------⑧---------------------[7]0
+RN_Mul_P3--P_RL——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+RN_Mul_P3--P_RL_i-----------------------⑨---------------------[8]0
+RN_Mul_P3--P_RL_i——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+RN_Mul_P3---轨迹衔接-!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+VUT.Rank_VU——Rank_VU---maked!!!!!! 
+ 
+RN_Mul_P3--衔接最后一个部分轨迹!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ad_V_all:-18
+mul_V_all:0.8
+mul_U_all:1
+mul_U_all_acu:1
+VUA.ad_trace——maked!!!!!! 
+VUA.ad_trace——maked!!!!!! 
+RN_Mul_P3--旋转伸缩!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+VUA.Pixel_Cut——in_cut: 801
+VUA.Pixel_Cut——out_cut: 801
+VUA.Pixel_Cut——maked!!!!!! 
+RN_Mul_P3--Pixel_Cut!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+VUA.Con_VU_EH——---done!!!!!!
+RN_Mul_P3--衔接首尾轨迹!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+VUA.Pixel_Cut——in_cut: 801
+VUA.Pixel_Cut——out_cut: 801
+VUA.Pixel_Cut——maked!!!!!! 
+RN_Mul_P3---去除无效点位成功！！！
+RN_Mul_P3--P_all_out-num: 750
+RN_Mul_P3--P_part_out-num: 801
+RN_Mul_P3--------------save P_all_out.txt ......
+FS.Save_Data——------Data--Saving......
+FS.Save_Data——Data:750
+FS.Save_Data——--------数据清空 准备写入.....
+FS.Save_Data——-------Data---Saving Done!!!!!!
+RN_Mul_P3--------------save P_all_out.txt done!!!!!!
+RN_Mul_P3-------部位轨迹-------imwrite(png_Tra_part, body_mask0)    done!!!!!!
+RN_Mul_P3--------全部轨迹------imwrite(png_Tra_all, body_mask0)    done!!!!!!
+RN_Mul_P3--P3------------------ok
+RN_Mul_P3------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------！！！！
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_All.txt
+DR.txt2vec——尺寸8 1
+
+ DR.txt2vec——文件读取
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/acu_vu_zheng.txt
+DR.txt2vec——尺寸122 2
+RN_Mul_P3--旧套餐：0,4
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Line_L.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Line_L_i.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Line_R.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Line_R_i.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Loin_8.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_shoulder_8.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Loin_C.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_shoulder_LC.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_shoulder_RC.txt
+DR.txt2vec——尺寸5 1
+RN_Mul_P3--腰线L_LL中心点：90,120
+RN_Mul_P3--肩线L_SL1/3中心点：85,108,43
+RN_Mul_P3--肩线L_SL2/3中心点：85,147,43
+RN_Mul_P3----肩部圈-L半径：7,25
+RN_Mul_P3----肩部圈-R半径：7,25
+RN_Mul_P3--PC_L90，121，34
+RN_Mul_P3--PC_S85，129，42
+RN_Mul_P3--P_LO----------------------①----------------------[0]0
+RN_Mul_P3--P_LO-------------------------00
+RN_Mul_P3--P_LO-----腹部圈---缩小跨度半径---------
+VUT.Gen_cir_center——Gen_cir_center---1
+VUT.Gen_cir_center——Gen_cir_center---2
+m_vu8,11
+VUT.Gen_cir_center——腹部内收Gen_cir_center---3
+VUT.Gen_cir_center——trace_cir_c_VU---maked!!!!!
+ 
+RN_Mul_P3--O_LC: 76
+RN_Mul_P3--P_LO-------------------------01
+RN_Mul_P3--P_LO-------------------------02
+VUT.Gen_cir_vu——半径: 23
+VUT.Gen_cir_vu——cir_q1: 37
+VUT.Gen_cir_vu——CIR_NUM: 148
+VUT.Gen_cir_vu——圆圈完成！-------------------------------------------------
+RN_Mul_P3--P_LO-------------------------03
+RN_Mul_P3--P_LO-------------------------04
+RN_Mul_P3--P_LO-------------------------05
+RN_Mul_P3--P_LO-------------------------06
+RN_Mul_P3--P_LO-------------------------07
+RN_Mul_P3--P_LO——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+RN_Mul_P3--P_S0_L----------------------②----------------------[1]0
+RN_Mul_P3--P_S0_L——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+RN_Mul_P3--P_S0_R----------------------③----------------------[2]0
+RN_Mul_P3--P_S0_R——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+RN_Mul_P3--P_L8------------------------④----------------------[3]0
+RN_Mul_P3--P_L8——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+RN_Mul_P3--P_S8--------------------------⑤--------------------[4]0
+RN_Mul_P3--P_S8——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+RN_Mul_P3--P_LL------------------------⑥----------------------[5]0
+RN_Mul_P3--P_LL——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+RN_Mul_P3--P_LL_i-----------------------⑦---------------------[6]0
+RN_Mul_P3--P_LL_i——did!!!!!!!!!!
+RN_Mul_P3--P_RL-------------------------⑧---------------------[7]0
+RN_Mul_P3--P_RL——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+RN_Mul_P3--P_RL_i-----------------------⑨---------------------[8]0
+RN_Mul_P3--P_RL_i——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+RN_Mul_P3---轨迹衔接-!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+VUT.Rank_VU——Rank_VU---maked!!!!!! 
+ 
+RN_Mul_P3--衔接最后一个部分轨迹!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ad_V_all:-18
+mul_V_all:0.8
+mul_U_all:1.1
+mul_U_all_acu:1
+VUA.ad_trace——maked!!!!!! 
+VUA.ad_trace——maked!!!!!! 
+RN_Mul_P3--旋转伸缩!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+VUA.Pixel_Cut——in_cut: 801
+VUA.Pixel_Cut——out_cut: 801
+VUA.Pixel_Cut——maked!!!!!! 
+RN_Mul_P3--Pixel_Cut!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+VUA.Con_VU_EH——---done!!!!!!
+RN_Mul_P3--衔接首尾轨迹!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+VUA.Pixel_Cut——in_cut: 801
+VUA.Pixel_Cut——out_cut: 801
+VUA.Pixel_Cut——maked!!!!!! 
+RN_Mul_P3---去除无效点位成功！！！
+RN_Mul_P3--P_all_out-num: 816
+RN_Mul_P3--P_part_out-num: 801
+RN_Mul_P3--------------save P_all_out.txt ......
+FS.Save_Data——------Data--Saving......
+FS.Save_Data——Data:816
+FS.Save_Data——--------数据清空 准备写入.....
+FS.Save_Data——-------Data---Saving Done!!!!!!
+RN_Mul_P3--------------save P_all_out.txt done!!!!!!
+RN_Mul_P3-------部位轨迹-------imwrite(png_Tra_part, body_mask0)    done!!!!!!
+RN_Mul_P3--------全部轨迹------imwrite(png_Tra_all, body_mask0)    done!!!!!!
+RN_Mul_P3--P3------------------ok
+RN_Mul_P3------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------！！！！
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_All.txt
+DR.txt2vec——尺寸8 1
+
+ DR.txt2vec——文件读取
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/acu_vu_zheng.txt
+DR.txt2vec——尺寸122 2
+RN_Mul_P3--旧套餐：0,4
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Line_L.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Line_L_i.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Line_R.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Line_R_i.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Loin_8.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_shoulder_8.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Loin_C.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_shoulder_LC.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_shoulder_RC.txt
+DR.txt2vec——尺寸5 1
+RN_Mul_P3--腰线L_LL中心点：90,120
+RN_Mul_P3--肩线L_SL1/3中心点：85,108,43
+RN_Mul_P3--肩线L_SL2/3中心点：85,147,43
+RN_Mul_P3----肩部圈-L半径：7,25
+RN_Mul_P3----肩部圈-R半径：7,25
+RN_Mul_P3--PC_L90，121，34
+RN_Mul_P3--PC_S85，129，42
+RN_Mul_P3--P_LO----------------------①----------------------[0]0
+RN_Mul_P3--P_LO-------------------------00
+RN_Mul_P3--P_LO-----腹部圈---缩小跨度半径---------
+VUT.Gen_cir_center——Gen_cir_center---1
+VUT.Gen_cir_center——Gen_cir_center---2
+m_vu8,11
+VUT.Gen_cir_center——腹部内收Gen_cir_center---3
+VUT.Gen_cir_center——trace_cir_c_VU---maked!!!!!
+ 
+RN_Mul_P3--O_LC: 76
+RN_Mul_P3--P_LO-------------------------01
+RN_Mul_P3--P_LO-------------------------02
+VUT.Gen_cir_vu——半径: 23
+VUT.Gen_cir_vu——cir_q1: 37
+VUT.Gen_cir_vu——CIR_NUM: 148
+VUT.Gen_cir_vu——圆圈完成！-------------------------------------------------
+RN_Mul_P3--P_LO-------------------------03
+RN_Mul_P3--P_LO-------------------------04
+RN_Mul_P3--P_LO-------------------------05
+RN_Mul_P3--P_LO-------------------------06
+RN_Mul_P3--P_LO-------------------------07
+RN_Mul_P3--P_LO——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+RN_Mul_P3--P_S0_L----------------------②----------------------[1]0
+RN_Mul_P3--P_S0_L——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+RN_Mul_P3--P_S0_R----------------------③----------------------[2]0
+RN_Mul_P3--P_S0_R——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+RN_Mul_P3--P_L8------------------------④----------------------[3]0
+RN_Mul_P3--P_L8——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+RN_Mul_P3--P_S8--------------------------⑤--------------------[4]0
+RN_Mul_P3--P_S8——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+RN_Mul_P3--P_LL------------------------⑥----------------------[5]0
+RN_Mul_P3--P_LL——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+RN_Mul_P3--P_LL_i-----------------------⑦---------------------[6]0
+RN_Mul_P3--P_LL_i——did!!!!!!!!!!
+RN_Mul_P3--P_RL-------------------------⑧---------------------[7]0
+RN_Mul_P3--P_RL——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+RN_Mul_P3--P_RL_i-----------------------⑨---------------------[8]0
+RN_Mul_P3--P_RL_i——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+RN_Mul_P3---轨迹衔接-!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+VUT.Rank_VU——Rank_VU---maked!!!!!! 
+ 
+RN_Mul_P3--衔接最后一个部分轨迹!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ad_V_all:-20
+mul_V_all:0.8
+mul_U_all:1.1
+mul_U_all_acu:1
+VUA.ad_trace——maked!!!!!! 
+VUA.ad_trace——maked!!!!!! 
+RN_Mul_P3--旋转伸缩!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+VUA.Pixel_Cut——in_cut: 801
+VUA.Pixel_Cut——out_cut: 801
+VUA.Pixel_Cut——maked!!!!!! 
+RN_Mul_P3--Pixel_Cut!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+VUA.Con_VU_EH——---done!!!!!!
+RN_Mul_P3--衔接首尾轨迹!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+VUA.Pixel_Cut——in_cut: 801
+VUA.Pixel_Cut——out_cut: 801
+VUA.Pixel_Cut——maked!!!!!! 
+RN_Mul_P3---去除无效点位成功！！！
+RN_Mul_P3--P_all_out-num: 816
+RN_Mul_P3--P_part_out-num: 801
+RN_Mul_P3--------------save P_all_out.txt ......
+FS.Save_Data——------Data--Saving......
+FS.Save_Data——Data:816
+FS.Save_Data——--------数据清空 准备写入.....
+FS.Save_Data——-------Data---Saving Done!!!!!!
+RN_Mul_P3--------------save P_all_out.txt done!!!!!!
+RN_Mul_P3-------部位轨迹-------imwrite(png_Tra_part, body_mask0)    done!!!!!!
+RN_Mul_P3--------全部轨迹------imwrite(png_Tra_all, body_mask0)    done!!!!!!
+RN_Mul_P3--P3------------------ok
+RN_Mul_P3------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------！！！！
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_All.txt
+DR.txt2vec——尺寸8 1
+
+ DR.txt2vec——文件读取
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/acu_vu_zheng.txt
+DR.txt2vec——尺寸122 2
+RN_Mul_P3--旧套餐：0,4
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Line_L.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Line_L_i.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Line_R.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Line_R_i.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Loin_8.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_shoulder_8.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Loin_C.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_shoulder_LC.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_shoulder_RC.txt
+DR.txt2vec——尺寸5 1
+RN_Mul_P3--腰线L_LL中心点：90,120
+RN_Mul_P3--肩线L_SL1/3中心点：85,108,43
+RN_Mul_P3--肩线L_SL2/3中心点：85,147,43
+RN_Mul_P3----肩部圈-L半径：7,25
+RN_Mul_P3----肩部圈-R半径：7,25
+RN_Mul_P3--PC_L90，121，34
+RN_Mul_P3--PC_S85，129，42
+RN_Mul_P3--P_LO----------------------①----------------------[0]0
+RN_Mul_P3--P_LO-------------------------00
+RN_Mul_P3--P_LO-----腹部圈---缩小跨度半径---------
+VUT.Gen_cir_center——Gen_cir_center---1
+VUT.Gen_cir_center——Gen_cir_center---2
+m_vu8,11
+VUT.Gen_cir_center——腹部内收Gen_cir_center---3
+VUT.Gen_cir_center——trace_cir_c_VU---maked!!!!!
+ 
+RN_Mul_P3--O_LC: 76
+RN_Mul_P3--P_LO-------------------------01
+RN_Mul_P3--P_LO-------------------------02
+VUT.Gen_cir_vu——半径: 23
+VUT.Gen_cir_vu——cir_q1: 37
+VUT.Gen_cir_vu——CIR_NUM: 148
+VUT.Gen_cir_vu——圆圈完成！-------------------------------------------------
+RN_Mul_P3--P_LO-------------------------03
+RN_Mul_P3--P_LO-------------------------04
+RN_Mul_P3--P_LO-------------------------05
+RN_Mul_P3--P_LO-------------------------06
+RN_Mul_P3--P_LO-------------------------07
+RN_Mul_P3--P_LO——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+RN_Mul_P3--P_S0_L----------------------②----------------------[1]0
+RN_Mul_P3--P_S0_L——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+RN_Mul_P3--P_S0_R----------------------③----------------------[2]0
+RN_Mul_P3--P_S0_R——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+RN_Mul_P3--P_L8------------------------④----------------------[3]0
+RN_Mul_P3--P_L8——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+RN_Mul_P3--P_S8--------------------------⑤--------------------[4]0
+RN_Mul_P3--P_S8——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+RN_Mul_P3--P_LL------------------------⑥----------------------[5]0
+RN_Mul_P3--P_LL——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+RN_Mul_P3--P_LL_i-----------------------⑦---------------------[6]0
+RN_Mul_P3--P_LL_i——did!!!!!!!!!!
+RN_Mul_P3--P_RL-------------------------⑧---------------------[7]0
+RN_Mul_P3--P_RL——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+RN_Mul_P3--P_RL_i-----------------------⑨---------------------[8]0
+RN_Mul_P3--P_RL_i——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+RN_Mul_P3---轨迹衔接-!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+VUT.Rank_VU——Rank_VU---maked!!!!!! 
+ 
+RN_Mul_P3--衔接最后一个部分轨迹!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ad_V_all:-20
+mul_V_all:0.7
+mul_U_all:1.1
+mul_U_all_acu:1
+VUA.ad_trace——maked!!!!!! 
+VUA.ad_trace——maked!!!!!! 
+RN_Mul_P3--旋转伸缩!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+VUA.Pixel_Cut——in_cut: 801
+VUA.Pixel_Cut——out_cut: 801
+VUA.Pixel_Cut——maked!!!!!! 
+RN_Mul_P3--Pixel_Cut!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+VUA.Con_VU_EH——---done!!!!!!
+RN_Mul_P3--衔接首尾轨迹!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+VUA.Pixel_Cut——in_cut: 801
+VUA.Pixel_Cut——out_cut: 801
+VUA.Pixel_Cut——maked!!!!!! 
+RN_Mul_P3---去除无效点位成功！！！
+RN_Mul_P3--P_all_out-num: 799
+RN_Mul_P3--P_part_out-num: 801
+RN_Mul_P3--------------save P_all_out.txt ......
+FS.Save_Data——------Data--Saving......
+FS.Save_Data——Data:799
+FS.Save_Data——--------数据清空 准备写入.....
+FS.Save_Data——-------Data---Saving Done!!!!!!
+RN_Mul_P3--------------save P_all_out.txt done!!!!!!
+RN_Mul_P3-------部位轨迹-------imwrite(png_Tra_part, body_mask0)    done!!!!!!
+RN_Mul_P3--------全部轨迹------imwrite(png_Tra_all, body_mask0)    done!!!!!!
+RN_Mul_P3--P3------------------ok
+RN_Mul_P3------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------！！！！
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_All.txt
+DR.txt2vec——尺寸8 1
+
+ DR.txt2vec——文件读取
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/acu_vu_zheng.txt
+DR.txt2vec——尺寸122 2
+RN_Mul_P3--旧套餐：0,4
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Line_L.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Line_L_i.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Line_R.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Line_R_i.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Loin_8.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_shoulder_8.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Loin_C.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_shoulder_LC.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_shoulder_RC.txt
+DR.txt2vec——尺寸5 1
+RN_Mul_P3--腰线L_LL中心点：90,120
+RN_Mul_P3--肩线L_SL1/3中心点：85,108,43
+RN_Mul_P3--肩线L_SL2/3中心点：85,147,43
+RN_Mul_P3----肩部圈-L半径：7,25
+RN_Mul_P3----肩部圈-R半径：7,25
+RN_Mul_P3--PC_L90，121，34
+RN_Mul_P3--PC_S85，129，42
+RN_Mul_P3--P_LO----------------------①----------------------[0]0
+RN_Mul_P3--P_LO-------------------------00
+RN_Mul_P3--P_LO-----腹部圈---缩小跨度半径---------
+VUT.Gen_cir_center——Gen_cir_center---1
+VUT.Gen_cir_center——Gen_cir_center---2
+m_vu8,11
+VUT.Gen_cir_center——腹部内收Gen_cir_center---3
+VUT.Gen_cir_center——trace_cir_c_VU---maked!!!!!
+ 
+RN_Mul_P3--O_LC: 76
+RN_Mul_P3--P_LO-------------------------01
+RN_Mul_P3--P_LO-------------------------02
+VUT.Gen_cir_vu——半径: 23
+VUT.Gen_cir_vu——cir_q1: 37
+VUT.Gen_cir_vu——CIR_NUM: 148
+VUT.Gen_cir_vu——圆圈完成！-------------------------------------------------
+RN_Mul_P3--P_LO-------------------------03
+RN_Mul_P3--P_LO-------------------------04
+RN_Mul_P3--P_LO-------------------------05
+RN_Mul_P3--P_LO-------------------------06
+RN_Mul_P3--P_LO-------------------------07
+RN_Mul_P3--P_LO——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+RN_Mul_P3--P_S0_L----------------------②----------------------[1]0
+RN_Mul_P3--P_S0_L——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+RN_Mul_P3--P_S0_R----------------------③----------------------[2]0
+RN_Mul_P3--P_S0_R——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+RN_Mul_P3--P_L8------------------------④----------------------[3]0
+RN_Mul_P3--P_L8——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+RN_Mul_P3--P_S8--------------------------⑤--------------------[4]0
+RN_Mul_P3--P_S8——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+RN_Mul_P3--P_LL------------------------⑥----------------------[5]0
+RN_Mul_P3--P_LL——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+RN_Mul_P3--P_LL_i-----------------------⑦---------------------[6]0
+RN_Mul_P3--P_LL_i——did!!!!!!!!!!
+RN_Mul_P3--P_RL-------------------------⑧---------------------[7]0
+RN_Mul_P3--P_RL——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+RN_Mul_P3--P_RL_i-----------------------⑨---------------------[8]0
+RN_Mul_P3--P_RL_i——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+RN_Mul_P3---轨迹衔接-!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+VUT.Rank_VU——Rank_VU---maked!!!!!! 
+ 
+RN_Mul_P3--衔接最后一个部分轨迹!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ad_V_all:-20
+mul_V_all:0.7
+mul_U_all:1.1
+mul_U_all_acu:1
+VUA.ad_trace——maked!!!!!! 
+VUA.ad_trace——maked!!!!!! 
+RN_Mul_P3--旋转伸缩!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+VUA.Pixel_Cut——in_cut: 1030
+VUA.Pixel_Cut——out_cut: 1030
+VUA.Pixel_Cut——maked!!!!!! 
+RN_Mul_P3--Pixel_Cut!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+VUA.Con_VU_EH——---done!!!!!!
+RN_Mul_P3--衔接首尾轨迹!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+VUA.Pixel_Cut——in_cut: 1030
+VUA.Pixel_Cut——out_cut: 1030
+VUA.Pixel_Cut——maked!!!!!! 
+RN_Mul_P3---去除无效点位成功！！！
+RN_Mul_P3--P_all_out-num: 1026
+RN_Mul_P3--P_part_out-num: 1030
+RN_Mul_P3--------------save P_all_out.txt ......
+FS.Save_Data——------Data--Saving......
+FS.Save_Data——Data:1026
+FS.Save_Data——--------数据清空 准备写入.....
+FS.Save_Data——-------Data---Saving Done!!!!!!
+RN_Mul_P3--------------save P_all_out.txt done!!!!!!
+RN_Mul_P3-------部位轨迹-------imwrite(png_Tra_part, body_mask0)    done!!!!!!
+RN_Mul_P3--------全部轨迹------imwrite(png_Tra_all, body_mask0)    done!!!!!!
+RN_Mul_P3--P3------------------ok
+RN_Mul_P3------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------！！！！
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_All.txt
+DR.txt2vec——尺寸8 1
+
+ DR.txt2vec——文件读取
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/acu_vu_zheng.txt
+DR.txt2vec——尺寸122 2
+RN_Mul_P3--旧套餐：0,4
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Line_L.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Line_L_i.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Line_R.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Line_R_i.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Loin_8.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_shoulder_8.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Loin_C.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_shoulder_LC.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_shoulder_RC.txt
+DR.txt2vec——尺寸5 1
+RN_Mul_P3--腰线L_LL中心点：90,120
+RN_Mul_P3--肩线L_SL1/3中心点：85,108,43
+RN_Mul_P3--肩线L_SL2/3中心点：85,147,43
+RN_Mul_P3----肩部圈-L半径：7,25
+RN_Mul_P3----肩部圈-R半径：7,25
+RN_Mul_P3--PC_L90，121，34
+RN_Mul_P3--PC_S85，129，42
+RN_Mul_P3--P_LO----------------------①----------------------[0]0
+RN_Mul_P3--P_LO-------------------------00
+RN_Mul_P3--P_LO-----腹部圈---缩小跨度半径---------
+VUT.Gen_cir_center——Gen_cir_center---1
+VUT.Gen_cir_center——Gen_cir_center---2
+m_vu8,11
+VUT.Gen_cir_center——腹部内收Gen_cir_center---3
+VUT.Gen_cir_center——trace_cir_c_VU---maked!!!!!
+ 
+RN_Mul_P3--O_LC: 76
+RN_Mul_P3--P_LO-------------------------01
+RN_Mul_P3--P_LO-------------------------02
+VUT.Gen_cir_vu——半径: 23
+VUT.Gen_cir_vu——cir_q1: 37
+VUT.Gen_cir_vu——CIR_NUM: 148
+VUT.Gen_cir_vu——圆圈完成！-------------------------------------------------
+RN_Mul_P3--P_LO-------------------------03
+RN_Mul_P3--P_LO-------------------------04
+RN_Mul_P3--P_LO-------------------------05
+RN_Mul_P3--P_LO-------------------------06
+RN_Mul_P3--P_LO-------------------------07
+RN_Mul_P3--P_LO——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+RN_Mul_P3--P_S0_L----------------------②----------------------[1]0
+RN_Mul_P3--P_S0_L——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+RN_Mul_P3--P_S0_R----------------------③----------------------[2]0
+RN_Mul_P3--P_S0_R——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+RN_Mul_P3--P_L8------------------------④----------------------[3]0
+RN_Mul_P3--P_L8——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+RN_Mul_P3--P_S8--------------------------⑤--------------------[4]0
+RN_Mul_P3--P_S8——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+RN_Mul_P3--P_LL------------------------⑥----------------------[5]0
+RN_Mul_P3--P_LL——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+RN_Mul_P3--P_LL_i-----------------------⑦---------------------[6]0
+RN_Mul_P3--P_LL_i——did!!!!!!!!!!
+RN_Mul_P3--P_RL-------------------------⑧---------------------[7]0
+RN_Mul_P3--P_RL——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+RN_Mul_P3--P_RL_i-----------------------⑨---------------------[8]0
+RN_Mul_P3--P_RL_i——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+RN_Mul_P3---轨迹衔接-!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+VUT.Rank_VU——Rank_VU---maked!!!!!! 
+ 
+RN_Mul_P3--衔接最后一个部分轨迹!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ad_V_all:-20
+mul_V_all:0.7
+mul_U_all:1
+mul_U_all_acu:1
+VUA.ad_trace——maked!!!!!! 
+VUA.ad_trace——maked!!!!!! 
+RN_Mul_P3--旋转伸缩!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+VUA.Pixel_Cut——in_cut: 1030
+VUA.Pixel_Cut——out_cut: 1030
+VUA.Pixel_Cut——maked!!!!!! 
+RN_Mul_P3--Pixel_Cut!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+VUA.Con_VU_EH——---done!!!!!!
+RN_Mul_P3--衔接首尾轨迹!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+VUA.Pixel_Cut——in_cut: 1030
+VUA.Pixel_Cut——out_cut: 1030
+VUA.Pixel_Cut——maked!!!!!! 
+RN_Mul_P3---去除无效点位成功！！！
+RN_Mul_P3--P_all_out-num: 942
+RN_Mul_P3--P_part_out-num: 1030
+RN_Mul_P3--------------save P_all_out.txt ......
+FS.Save_Data——------Data--Saving......
+FS.Save_Data——Data:942
+FS.Save_Data——--------数据清空 准备写入.....
+FS.Save_Data——-------Data---Saving Done!!!!!!
+RN_Mul_P3--------------save P_all_out.txt done!!!!!!
+RN_Mul_P3-------部位轨迹-------imwrite(png_Tra_part, body_mask0)    done!!!!!!
+RN_Mul_P3--------全部轨迹------imwrite(png_Tra_all, body_mask0)    done!!!!!!
+RN_Mul_P3--P3------------------ok

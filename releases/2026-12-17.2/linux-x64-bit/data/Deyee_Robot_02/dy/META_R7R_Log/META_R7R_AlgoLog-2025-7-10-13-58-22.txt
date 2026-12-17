@@ -1,0 +1,847 @@
+META_R7R_P0------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------！！！！
+META_R7R_P0------------------------------存储日志---------------------------------
+ 
+META_R7R_P0--算法版本：META_R7R_2025.04.23.01_Rele
+AL.DelLog——检查日志长度...... 
+AL.DelLog——****** 剔除无效文件名字：.
+AL.DelLog——****** 剔除无效文件名字：..
+AL.DelLog——@@@@有效文件名：  META_R7R_AlgoLog-2025-6-5-14-28-24.txt —— 1
+AL.DelLog——@@@@有效文件名：  META_R7R_AlgoLog-2025-6-6-15-6-12.txt —— 2
+AL.DelLog——@@@@有效文件名：  META_R7R_AlgoLog-2025-6-6-15-23-15.txt —— 3
+AL.DelLog——@@@@有效文件名：  META_R7R_AlgoLog-2025-6-6-15-24-1.txt —— 4
+AL.DelLog——@@@@有效文件名：  META_R7R_AlgoLog-2025-6-6-16-16-14.txt —— 5
+AL.DelLog——@@@@有效文件名：  META_R7R_AlgoLog-2025-6-6-16-18-31.txt —— 6
+AL.DelLog——@@@@有效文件名：  META_R7R_AlgoLog-2025-7-10-13-58-22.txt —— 7
+AL.DelLog——@@@@有效文件名：  META_R7R_AlgoLog-2025-5-6-14-46-15.txt —— 8
+AL.DelLog——@@@@有效文件名：  META_R7R_AlgoLog-2025-5-6-14-49-23.txt —— 9
+AL.DelLog——@@@@有效文件名：  META_R7R_AlgoLog-2025-5-6-14-53-15.txt —— 10
+AL.DelLog——@@@@有效文件名：  META_R7R_AlgoLog-2025-5-6-15-7-2.txt —— 11
+AL.DelLog——@@@@有效文件名：  META_R7R_AlgoLog-2025-5-6-15-17-24.txt —— 12
+AL.DelLog——@@@@有效文件名：  META_R7R_AlgoLog-2025-5-6-15-19-39.txt —— 13
+AL.DelLog——@@@@有效文件名：  META_R7R_AlgoLog-2025-5-6-15-28-31.txt —— 14
+AL.DelLog——@@@@有效文件名：  META_R7R_AlgoLog-2025-6-5-14-23-31.txt —— 15
+AL.DelLog——@@@@有效文件名：  META_R7R_AlgoLog-2025-6-5-14-28-13.txt —— 16
+AL.DelLog——---------------------------
+
+AL.DelLog——删除多余日志!!!! 上限为：16/15
+AL.DelLog——delete_file：/sdcard/dy/META_R7R_Log/META_R7R_AlgoLog-2025-5-6-14-46-15.txt
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/mode.txt
+DR.txt2vec——尺寸3 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/part_rank.txt
+DR.txt2vec——尺寸1 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/part_chose.txt
+DR.txt2vec——尺寸9 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/meal.txt
+DR.txt2vec——尺寸2 1
+META_R7R_P0--机器正位运行-Front！！！
+META_R7R_P0--P0-------结束！！！
+META_R7R_P1------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------！！！！
+META_R7R_P1------------点云读取----------！！！！
+META_R7R_P1------- Read point success......
+META_R7R_P1------------P1,读取结束----------！！！！
+META_R7R_P2------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------！！！！
+META_R7R_P2--P2-------开始......
+META_R7R_P2--修改后的seg_v_min&seg_v_min:179, 280, 139
+META_R7R_P2--num_nan：72309
+META_R7R_P2------------pc_z_min: 703
+META_R7R_P2------------深度点云分割:703, 853
+META_R7R_P2------------点云分割结束、生成掩膜矩阵---------！！！！！！！！
+PP.Gen_Line_LL__SL——L_LL_set-num140, 229
+PP.Gen_Line_LL__SL——L_SL_set-num140, 230
+PP.Loca_line_cut——L_LL L_SL 位置: 229, 230
+PP.Loca_line_cut——L_LL L_SL 长度: 69, 68
+PP.Loca_line_cut——L_LL L_SL 更换长度: 68, 69
+PP.Gen_Line_LL__SL——Sel_L_LL-num71
+PP.Gen_Line_LL__SL——Sel_L_SL-num72
+ L_LL-num: 71
+ L_SL-num: 72
+PP.Denoise_Seg——-------------降噪分割--------------！！！！！！
+PP.Denoise_Seg——-------------X梯度--------------！！！！！！
+PP.Denoise_Seg——-------------Y梯度--------------！！！！！！
+PP.Denoise_Seg——-------------XY合并--------------！！！！！！
+META_R7R_P2------------人体边界处理----------！！！！！！！！
+META_R7R_P2------------P2结束----------！！！！
+META_R7R_P3------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------！！！！
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_All.txt
+DR.txt2vec——尺寸8 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Line_L.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Line_L_i.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Line_R.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Line_R_i.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Loin_8.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_shoulder_8.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Loin_C.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_shoulder_LC.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_shoulder_RC.txt
+DR.txt2vec——尺寸5 1
+META_R7R_P3--旧套餐：0,4
+META_R7R_P3--腰线L_LL中心点：229,132
+META_R7R_P3--肩线L_SL1/3中心点：230,120,26
+META_R7R_P3--肩线L_SL2/3中心点：230,144,26
+META_R7R_P3----肩部圈-L半径：4,25
+META_R7R_P3----肩部圈-R半径：4,25
+META_R7R_P3--PC_L229，133，25
+META_R7R_P3--PC_S230，133，25
+META_R7R_P3--P_LO----------------------①----------------------[0]0
+META_R7R_P3--P_LO-------------------------00
+META_R7R_P3--P_LO-----腹部圈---缩小跨度半径---------
+VUT.Gen_cir_center——Gen_cir_center---1
+VUT.Gen_cir_center——Gen_cir_center---2
+m_vu6,8
+VUT.Gen_cir_center——腹部内收Gen_cir_center---3
+VUT.Gen_cir_center——trace_cir_c_VU---maked!!!!!
+ 
+META_R7R_P3--O_LC: 52
+META_R7R_P3--P_LO-------------------------01
+META_R7R_P3--P_LO-------------------------02
+VUT.Gen_cir_vu——半径: 23
+VUT.Gen_cir_vu——cir_q1: 37
+VUT.Gen_cir_vu——CIR_NUM: 148
+VUT.Gen_cir_vu——圆圈完成！-------------------------------------------------
+META_R7R_P3--P_LO-------------------------03
+META_R7R_P3--P_LO-------------------------04
+META_R7R_P3--P_LO-------------------------05
+META_R7R_P3--P_LO-------------------------06
+META_R7R_P3--P_LO-------------------------07
+META_R7R_P3--P_LO——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+META_R7R_P3--P_S0_L----------------------②----------------------[1]0
+META_R7R_P3--P_S0_L——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+META_R7R_P3--P_S0_R----------------------③----------------------[2]0
+META_R7R_P3--P_S0_R——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+META_R7R_P3--P_L8------------------------④----------------------[3]0
+META_R7R_P3--P_L8——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+META_R7R_P3--P_S8--------------------------⑤--------------------[4]0
+META_R7R_P3--P_S8——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+META_R7R_P3--P_LL------------------------⑥----------------------[5]0
+META_R7R_P3--P_LL——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+META_R7R_P3--P_LL_i-----------------------⑦---------------------[6]0
+META_R7R_P3--P_LL_i——did!!!!!!!!!!
+META_R7R_P3--P_RL-------------------------⑧---------------------[7]0
+META_R7R_P3--P_RL——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+META_R7R_P3--P_RL_i-----------------------⑨---------------------[8]0
+META_R7R_P3--P_RL_i——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+META_R7R_P3---轨迹衔接-!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+VUT.Rank_VU——Rank_VU---maked!!!!!! 
+ 
+META_R7R_P3--衔接最后一个部分轨迹!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+旧轨迹朝左方式——正前朝左---镜像：DD_V139
+VUA.ad_trace——maked!!!!!! 
+旧轨迹朝左方式——正前朝左---镜像：DD_V139
+VUA.ad_trace——maked!!!!!! 
+META_R7R_P3--旋转伸缩!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+VUA.Pixel_Cut——in_cut: 576
+VUA.Pixel_Cut——out_cut: 576
+VUA.Pixel_Cut——maked!!!!!! 
+META_R7R_P3--Pixel_Cut!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+VUA.Con_VU——衔接首尾轨迹......
+VUA.Con_VU——---done!!!!!!
+META_R7R_P3--衔接首尾轨迹!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+VUA.Pixel_Cut——in_cut: 576
+VUA.Pixel_Cut——out_cut: 576
+VUA.Pixel_Cut——maked!!!!!! 
+META_R7R_P3---去除无效点位成功！！！
+META_R7R_P3--P_all_out-num: 578
+META_R7R_P3--P_part_out-num: 576
+META_R7R_P3--------------save P_all_out.txt ......
+FS.Save_Data——------Data--Saving......
+FS.Save_Data——Data:578
+FS.Save_Data——--------数据清空 准备写入.....
+FS.Save_Data——-------Data---Saving Done!!!!!!
+META_R7R_P3--------------save P_all_out.txt done!!!!!!
+META_R7R_P3-------部位轨迹-------imwrite(png_Tra_part, body_mask0)    done!!!!!!
+META_R7R_P3--------全部轨迹------imwrite(png_Tra_all, body_mask0)    done!!!!!!
+META_R7R_P3--P3------------------ok
+META_R7R_P3------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------！！！！
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_All.txt
+DR.txt2vec——尺寸8 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Line_L.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Line_L_i.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Line_R.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Line_R_i.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Loin_8.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_shoulder_8.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Loin_C.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_shoulder_LC.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_shoulder_RC.txt
+DR.txt2vec——尺寸5 1
+META_R7R_P3--旧套餐：0,4
+META_R7R_P3--腰线L_LL中心点：229,132
+META_R7R_P3--肩线L_SL1/3中心点：230,120,26
+META_R7R_P3--肩线L_SL2/3中心点：230,144,26
+META_R7R_P3----肩部圈-L半径：4,25
+META_R7R_P3----肩部圈-R半径：4,25
+META_R7R_P3--PC_L229，133，25
+META_R7R_P3--PC_S230，133，25
+META_R7R_P3--P_LO----------------------①----------------------[0]0
+META_R7R_P3--P_LO-------------------------00
+META_R7R_P3--P_LO-----腹部圈---缩小跨度半径---------
+VUT.Gen_cir_center——Gen_cir_center---1
+VUT.Gen_cir_center——Gen_cir_center---2
+m_vu6,8
+VUT.Gen_cir_center——腹部内收Gen_cir_center---3
+VUT.Gen_cir_center——trace_cir_c_VU---maked!!!!!
+ 
+META_R7R_P3--O_LC: 52
+META_R7R_P3--P_LO-------------------------01
+META_R7R_P3--P_LO-------------------------02
+VUT.Gen_cir_vu——半径: 23
+VUT.Gen_cir_vu——cir_q1: 37
+VUT.Gen_cir_vu——CIR_NUM: 148
+VUT.Gen_cir_vu——圆圈完成！-------------------------------------------------
+META_R7R_P3--P_LO-------------------------03
+META_R7R_P3--P_LO-------------------------04
+META_R7R_P3--P_LO-------------------------05
+META_R7R_P3--P_LO-------------------------06
+META_R7R_P3--P_LO-------------------------07
+META_R7R_P3--P_LO——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+META_R7R_P3--P_S0_L----------------------②----------------------[1]0
+META_R7R_P3--P_S0_L——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+META_R7R_P3--P_S0_R----------------------③----------------------[2]0
+META_R7R_P3--P_S0_R——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+META_R7R_P3--P_L8------------------------④----------------------[3]0
+META_R7R_P3--P_L8——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+META_R7R_P3--P_S8--------------------------⑤--------------------[4]0
+META_R7R_P3--P_S8——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+META_R7R_P3--P_LL------------------------⑥----------------------[5]0
+META_R7R_P3--P_LL——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+META_R7R_P3--P_LL_i-----------------------⑦---------------------[6]0
+META_R7R_P3--P_LL_i——did!!!!!!!!!!
+META_R7R_P3--P_RL-------------------------⑧---------------------[7]0
+META_R7R_P3--P_RL——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+META_R7R_P3--P_RL_i-----------------------⑨---------------------[8]0
+META_R7R_P3--P_RL_i——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+META_R7R_P3---轨迹衔接-!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+VUT.Rank_VU——Rank_VU---maked!!!!!! 
+ 
+META_R7R_P3--衔接最后一个部分轨迹!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+旧轨迹朝左方式——正前朝左---镜像：DD_V139
+VUA.ad_trace——maked!!!!!! 
+旧轨迹朝左方式——正前朝左---镜像：DD_V139
+VUA.ad_trace——maked!!!!!! 
+META_R7R_P3--旋转伸缩!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+VUA.Pixel_Cut——in_cut: 576
+VUA.Pixel_Cut——out_cut: 576
+VUA.Pixel_Cut——maked!!!!!! 
+META_R7R_P3--Pixel_Cut!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+VUA.Con_VU——衔接首尾轨迹......
+VUA.Con_VU——---done!!!!!!
+META_R7R_P3--衔接首尾轨迹!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+VUA.Pixel_Cut——in_cut: 576
+VUA.Pixel_Cut——out_cut: 576
+VUA.Pixel_Cut——maked!!!!!! 
+META_R7R_P3---去除无效点位成功！！！
+META_R7R_P3--P_all_out-num: 578
+META_R7R_P3--P_part_out-num: 576
+META_R7R_P3--------------save P_all_out.txt ......
+FS.Save_Data——------Data--Saving......
+FS.Save_Data——Data:578
+FS.Save_Data——--------数据清空 准备写入.....
+FS.Save_Data——-------Data---Saving Done!!!!!!
+META_R7R_P3--------------save P_all_out.txt done!!!!!!
+META_R7R_P3-------部位轨迹-------imwrite(png_Tra_part, body_mask0)    done!!!!!!
+META_R7R_P3--------全部轨迹------imwrite(png_Tra_all, body_mask0)    done!!!!!!
+META_R7R_P3--P3------------------ok
+META_R7R_P3------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------！！！！
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_All.txt
+DR.txt2vec——尺寸8 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Line_L.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Line_L_i.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Line_R.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Line_R_i.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Loin_8.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_shoulder_8.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Loin_C.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_shoulder_LC.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_shoulder_RC.txt
+DR.txt2vec——尺寸5 1
+META_R7R_P3--旧套餐：0,4
+META_R7R_P3--腰线L_LL中心点：229,132
+META_R7R_P3--肩线L_SL1/3中心点：230,120,26
+META_R7R_P3--肩线L_SL2/3中心点：230,144,26
+META_R7R_P3----肩部圈-L半径：4,25
+META_R7R_P3----肩部圈-R半径：4,25
+META_R7R_P3--PC_L229，133，25
+META_R7R_P3--PC_S230，133，25
+META_R7R_P3--P_LO----------------------①----------------------[0]0
+META_R7R_P3--P_LO-------------------------00
+META_R7R_P3--P_LO-----腹部圈---缩小跨度半径---------
+VUT.Gen_cir_center——Gen_cir_center---1
+VUT.Gen_cir_center——Gen_cir_center---2
+m_vu6,8
+VUT.Gen_cir_center——腹部内收Gen_cir_center---3
+VUT.Gen_cir_center——trace_cir_c_VU---maked!!!!!
+ 
+META_R7R_P3--O_LC: 52
+META_R7R_P3--P_LO-------------------------01
+META_R7R_P3--P_LO-------------------------02
+VUT.Gen_cir_vu——半径: 23
+VUT.Gen_cir_vu——cir_q1: 37
+VUT.Gen_cir_vu——CIR_NUM: 148
+VUT.Gen_cir_vu——圆圈完成！-------------------------------------------------
+META_R7R_P3--P_LO-------------------------03
+META_R7R_P3--P_LO-------------------------04
+META_R7R_P3--P_LO-------------------------05
+META_R7R_P3--P_LO-------------------------06
+META_R7R_P3--P_LO-------------------------07
+META_R7R_P3--P_LO——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+META_R7R_P3--P_S0_L----------------------②----------------------[1]0
+META_R7R_P3--P_S0_L——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+META_R7R_P3--P_S0_R----------------------③----------------------[2]0
+META_R7R_P3--P_S0_R——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+META_R7R_P3--P_L8------------------------④----------------------[3]0
+META_R7R_P3--P_L8——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+META_R7R_P3--P_S8--------------------------⑤--------------------[4]0
+META_R7R_P3--P_S8——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+META_R7R_P3--P_LL------------------------⑥----------------------[5]0
+META_R7R_P3--P_LL——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+META_R7R_P3--P_LL_i-----------------------⑦---------------------[6]0
+META_R7R_P3--P_LL_i——did!!!!!!!!!!
+META_R7R_P3--P_RL-------------------------⑧---------------------[7]0
+META_R7R_P3--P_RL——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+META_R7R_P3--P_RL_i-----------------------⑨---------------------[8]0
+META_R7R_P3--P_RL_i——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+META_R7R_P3---轨迹衔接-!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+VUT.Rank_VU——Rank_VU---maked!!!!!! 
+ 
+META_R7R_P3--衔接最后一个部分轨迹!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+旧轨迹朝左方式——正前朝左---镜像：DD_V139
+VUA.ad_trace——maked!!!!!! 
+旧轨迹朝左方式——正前朝左---镜像：DD_V139
+VUA.ad_trace——maked!!!!!! 
+META_R7R_P3--旋转伸缩!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+VUA.Pixel_Cut——in_cut: 576
+VUA.Pixel_Cut——out_cut: 576
+VUA.Pixel_Cut——maked!!!!!! 
+META_R7R_P3--Pixel_Cut!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+VUA.Con_VU——衔接首尾轨迹......
+VUA.Con_VU——---done!!!!!!
+META_R7R_P3--衔接首尾轨迹!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+VUA.Pixel_Cut——in_cut: 576
+VUA.Pixel_Cut——out_cut: 576
+VUA.Pixel_Cut——maked!!!!!! 
+META_R7R_P3---去除无效点位成功！！！
+META_R7R_P3--P_all_out-num: 578
+META_R7R_P3--P_part_out-num: 576
+META_R7R_P3--------------save P_all_out.txt ......
+FS.Save_Data——------Data--Saving......
+FS.Save_Data——Data:578
+FS.Save_Data——--------数据清空 准备写入.....
+FS.Save_Data——-------Data---Saving Done!!!!!!
+META_R7R_P3--------------save P_all_out.txt done!!!!!!
+META_R7R_P3-------部位轨迹-------imwrite(png_Tra_part, body_mask0)    done!!!!!!
+META_R7R_P3--------全部轨迹------imwrite(png_Tra_all, body_mask0)    done!!!!!!
+META_R7R_P3--P3------------------ok
+META_R7R_P3------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------！！！！
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_All.txt
+DR.txt2vec——尺寸8 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Line_L.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Line_L_i.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Line_R.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Line_R_i.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Loin_8.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_shoulder_8.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Loin_C.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_shoulder_LC.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_shoulder_RC.txt
+DR.txt2vec——尺寸5 1
+META_R7R_P3--旧套餐：0,4
+META_R7R_P3--腰线L_LL中心点：229,132
+META_R7R_P3--肩线L_SL1/3中心点：230,120,26
+META_R7R_P3--肩线L_SL2/3中心点：230,144,26
+META_R7R_P3----肩部圈-L半径：7,26
+META_R7R_P3----肩部圈-R半径：7,26
+META_R7R_P3--PC_L229，133，26
+META_R7R_P3--PC_S230，133，26
+META_R7R_P3--P_LO----------------------①----------------------[0]0
+META_R7R_P3--P_LO-------------------------00
+META_R7R_P3--P_LO-----腹部圈---缩小跨度半径---------
+VUT.Gen_cir_center——Gen_cir_center---1
+VUT.Gen_cir_center——Gen_cir_center---2
+m_vu8,10
+VUT.Gen_cir_center——腹部内收Gen_cir_center---3
+VUT.Gen_cir_center——trace_cir_c_VU---maked!!!!!
+ 
+META_R7R_P3--O_LC: 68
+META_R7R_P3--P_LO-------------------------01
+META_R7R_P3--P_LO-------------------------02
+VUT.Gen_cir_vu——半径: 24
+VUT.Gen_cir_vu——cir_q1: 37
+VUT.Gen_cir_vu——CIR_NUM: 148
+VUT.Gen_cir_vu——圆圈完成！-------------------------------------------------
+META_R7R_P3--P_LO-------------------------03
+META_R7R_P3--P_LO-------------------------04
+META_R7R_P3--P_LO-------------------------05
+META_R7R_P3--P_LO-------------------------06
+META_R7R_P3--P_LO-------------------------07
+META_R7R_P3--P_LO——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+META_R7R_P3--P_S0_L----------------------②----------------------[1]0
+META_R7R_P3--P_S0_L——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+META_R7R_P3--P_S0_R----------------------③----------------------[2]0
+META_R7R_P3--P_S0_R——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+META_R7R_P3--P_L8------------------------④----------------------[3]0
+META_R7R_P3--P_L8——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+META_R7R_P3--P_S8--------------------------⑤--------------------[4]0
+META_R7R_P3--P_S8——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+META_R7R_P3--P_LL------------------------⑥----------------------[5]0
+META_R7R_P3--P_LL——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+META_R7R_P3--P_LL_i-----------------------⑦---------------------[6]0
+META_R7R_P3--P_LL_i——did!!!!!!!!!!
+META_R7R_P3--P_RL-------------------------⑧---------------------[7]0
+META_R7R_P3--P_RL——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+META_R7R_P3--P_RL_i-----------------------⑨---------------------[8]0
+META_R7R_P3--P_RL_i——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+META_R7R_P3---轨迹衔接-!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+VUT.Rank_VU——Rank_VU---maked!!!!!! 
+ 
+META_R7R_P3--衔接最后一个部分轨迹!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+旧轨迹朝左方式——正前朝左---镜像：DD_V139
+VUA.ad_trace——maked!!!!!! 
+旧轨迹朝左方式——正前朝左---镜像：DD_V139
+VUA.ad_trace——maked!!!!!! 
+META_R7R_P3--旋转伸缩!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+VUA.Pixel_Cut——in_cut: 1072
+VUA.Pixel_Cut——out_cut: 1072
+VUA.Pixel_Cut——maked!!!!!! 
+META_R7R_P3--Pixel_Cut!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+VUA.Con_VU——衔接首尾轨迹......
+VUA.Con_VU——---done!!!!!!
+META_R7R_P3--衔接首尾轨迹!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+VUA.Pixel_Cut——in_cut: 1072
+VUA.Pixel_Cut——out_cut: 1072
+VUA.Pixel_Cut——maked!!!!!! 
+META_R7R_P3---去除无效点位成功！！！
+META_R7R_P3--P_all_out-num: 1074
+META_R7R_P3--P_part_out-num: 1072
+META_R7R_P3--------------save P_all_out.txt ......
+FS.Save_Data——------Data--Saving......
+FS.Save_Data——Data:1074
+FS.Save_Data——--------数据清空 准备写入.....
+FS.Save_Data——-------Data---Saving Done!!!!!!
+META_R7R_P3--------------save P_all_out.txt done!!!!!!
+META_R7R_P3-------部位轨迹-------imwrite(png_Tra_part, body_mask0)    done!!!!!!
+META_R7R_P3--------全部轨迹------imwrite(png_Tra_all, body_mask0)    done!!!!!!
+META_R7R_P3--P3------------------ok
+META_R7R_P3------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------！！！！
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_All.txt
+DR.txt2vec——尺寸8 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Line_L.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Line_L_i.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Line_R.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Line_R_i.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Loin_8.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_shoulder_8.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Loin_C.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_shoulder_LC.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_shoulder_RC.txt
+DR.txt2vec——尺寸5 1
+META_R7R_P3--旧套餐：0,4
+META_R7R_P3--腰线L_LL中心点：229,132
+META_R7R_P3--肩线L_SL1/3中心点：230,120,26
+META_R7R_P3--肩线L_SL2/3中心点：230,144,26
+META_R7R_P3----肩部圈-L半径：7,26
+META_R7R_P3----肩部圈-R半径：7,26
+META_R7R_P3--PC_L229，133，26
+META_R7R_P3--PC_S230，133，26
+META_R7R_P3--P_LO----------------------①----------------------[0]0
+META_R7R_P3--P_LO-------------------------00
+META_R7R_P3--P_LO-----腹部圈---缩小跨度半径---------
+VUT.Gen_cir_center——Gen_cir_center---1
+VUT.Gen_cir_center——Gen_cir_center---2
+m_vu8,10
+VUT.Gen_cir_center——腹部内收Gen_cir_center---3
+VUT.Gen_cir_center——trace_cir_c_VU---maked!!!!!
+ 
+META_R7R_P3--O_LC: 68
+META_R7R_P3--P_LO-------------------------01
+META_R7R_P3--P_LO-------------------------02
+VUT.Gen_cir_vu——半径: 24
+VUT.Gen_cir_vu——cir_q1: 37
+VUT.Gen_cir_vu——CIR_NUM: 148
+VUT.Gen_cir_vu——圆圈完成！-------------------------------------------------
+META_R7R_P3--P_LO-------------------------03
+META_R7R_P3--P_LO-------------------------04
+META_R7R_P3--P_LO-------------------------05
+META_R7R_P3--P_LO-------------------------06
+META_R7R_P3--P_LO-------------------------07
+META_R7R_P3--P_LO——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+META_R7R_P3--P_S0_L----------------------②----------------------[1]0
+META_R7R_P3--P_S0_L——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+META_R7R_P3--P_S0_R----------------------③----------------------[2]0
+META_R7R_P3--P_S0_R——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+META_R7R_P3--P_L8------------------------④----------------------[3]0
+META_R7R_P3--P_L8——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+META_R7R_P3--P_S8--------------------------⑤--------------------[4]0
+META_R7R_P3--P_S8——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+META_R7R_P3--P_LL------------------------⑥----------------------[5]0
+META_R7R_P3--P_LL——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+META_R7R_P3--P_LL_i-----------------------⑦---------------------[6]0
+META_R7R_P3--P_LL_i——did!!!!!!!!!!
+META_R7R_P3--P_RL-------------------------⑧---------------------[7]0
+META_R7R_P3--P_RL——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+META_R7R_P3--P_RL_i-----------------------⑨---------------------[8]0
+META_R7R_P3--P_RL_i——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+META_R7R_P3---轨迹衔接-!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+VUT.Rank_VU——Rank_VU---maked!!!!!! 
+ 
+META_R7R_P3--衔接最后一个部分轨迹!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+旧轨迹朝左方式——正前朝左---镜像：DD_V139
+VUA.ad_trace——maked!!!!!! 
+旧轨迹朝左方式——正前朝左---镜像：DD_V139
+VUA.ad_trace——maked!!!!!! 
+META_R7R_P3--旋转伸缩!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+VUA.Pixel_Cut——in_cut: 1072
+VUA.Pixel_Cut——out_cut: 1072
+VUA.Pixel_Cut——maked!!!!!! 
+META_R7R_P3--Pixel_Cut!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+VUA.Con_VU——衔接首尾轨迹......
+VUA.Con_VU——---done!!!!!!
+META_R7R_P3--衔接首尾轨迹!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+VUA.Pixel_Cut——in_cut: 1072
+VUA.Pixel_Cut——out_cut: 1072
+VUA.Pixel_Cut——maked!!!!!! 
+META_R7R_P3---去除无效点位成功！！！
+META_R7R_P3--P_all_out-num: 1074
+META_R7R_P3--P_part_out-num: 1072
+META_R7R_P3--------------save P_all_out.txt ......
+FS.Save_Data——------Data--Saving......
+FS.Save_Data——Data:1074
+FS.Save_Data——--------数据清空 准备写入.....
+FS.Save_Data——-------Data---Saving Done!!!!!!
+META_R7R_P3--------------save P_all_out.txt done!!!!!!
+META_R7R_P3-------部位轨迹-------imwrite(png_Tra_part, body_mask0)    done!!!!!!
+META_R7R_P3--------全部轨迹------imwrite(png_Tra_all, body_mask0)    done!!!!!!
+META_R7R_P3--P3------------------ok
+META_R7R_P3------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------！！！！
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_All.txt
+DR.txt2vec——尺寸8 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Line_L.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Line_L_i.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Line_R.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Line_R_i.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Loin_8.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_shoulder_8.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_Loin_C.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_shoulder_LC.txt
+DR.txt2vec——尺寸5 1
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/ad_shoulder_RC.txt
+DR.txt2vec——尺寸5 1
+META_R7R_P3--旧套餐：0,4
+META_R7R_P3--腰线L_LL中心点：229,132
+META_R7R_P3--肩线L_SL1/3中心点：230,120,26
+META_R7R_P3--肩线L_SL2/3中心点：230,144,26
+META_R7R_P3----肩部圈-L半径：7,26
+META_R7R_P3----肩部圈-R半径：7,26
+META_R7R_P3--PC_L229，133，26
+META_R7R_P3--PC_S230，133，26
+META_R7R_P3--P_LO----------------------①----------------------[0]0
+META_R7R_P3--P_LO-------------------------00
+META_R7R_P3--P_LO-----腹部圈---缩小跨度半径---------
+VUT.Gen_cir_center——Gen_cir_center---1
+VUT.Gen_cir_center——Gen_cir_center---2
+m_vu8,10
+VUT.Gen_cir_center——腹部内收Gen_cir_center---3
+VUT.Gen_cir_center——trace_cir_c_VU---maked!!!!!
+ 
+META_R7R_P3--O_LC: 68
+META_R7R_P3--P_LO-------------------------01
+META_R7R_P3--P_LO-------------------------02
+VUT.Gen_cir_vu——半径: 24
+VUT.Gen_cir_vu——cir_q1: 37
+VUT.Gen_cir_vu——CIR_NUM: 148
+VUT.Gen_cir_vu——圆圈完成！-------------------------------------------------
+META_R7R_P3--P_LO-------------------------03
+META_R7R_P3--P_LO-------------------------04
+META_R7R_P3--P_LO-------------------------05
+META_R7R_P3--P_LO-------------------------06
+META_R7R_P3--P_LO-------------------------07
+META_R7R_P3--P_LO——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+META_R7R_P3--P_S0_L----------------------②----------------------[1]0
+META_R7R_P3--P_S0_L——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+META_R7R_P3--P_S0_R----------------------③----------------------[2]0
+META_R7R_P3--P_S0_R——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+META_R7R_P3--P_L8------------------------④----------------------[3]0
+META_R7R_P3--P_L8——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+META_R7R_P3--P_S8--------------------------⑤--------------------[4]0
+META_R7R_P3--P_S8——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+META_R7R_P3--P_LL------------------------⑥----------------------[5]0
+META_R7R_P3--P_LL——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+META_R7R_P3--P_LL_i-----------------------⑦---------------------[6]0
+META_R7R_P3--P_LL_i——did!!!!!!!!!!
+META_R7R_P3--P_RL-------------------------⑧---------------------[7]0
+META_R7R_P3--P_RL——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+META_R7R_P3--P_RL_i-----------------------⑨---------------------[8]0
+META_R7R_P3--P_RL_i——did!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+META_R7R_P3---轨迹衔接-!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+VUT.Rank_VU——Rank_VU---maked!!!!!! 
+ 
+META_R7R_P3--衔接最后一个部分轨迹!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+旧轨迹朝左方式——正前朝左---镜像：DD_V139
+VUA.ad_trace——maked!!!!!! 
+旧轨迹朝左方式——正前朝左---镜像：DD_V139
+VUA.ad_trace——maked!!!!!! 
+META_R7R_P3--旋转伸缩!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+VUA.Pixel_Cut——in_cut: 1072
+VUA.Pixel_Cut——out_cut: 1072
+VUA.Pixel_Cut——maked!!!!!! 
+META_R7R_P3--Pixel_Cut!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+VUA.Con_VU——衔接首尾轨迹......
+VUA.Con_VU——---done!!!!!!
+META_R7R_P3--衔接首尾轨迹!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+VUA.Pixel_Cut——in_cut: 1072
+VUA.Pixel_Cut——out_cut: 1072
+VUA.Pixel_Cut——maked!!!!!! 
+META_R7R_P3---去除无效点位成功！！！
+META_R7R_P3--P_all_out-num: 1074
+META_R7R_P3--P_part_out-num: 1072
+META_R7R_P3--------------save P_all_out.txt ......
+FS.Save_Data——------Data--Saving......
+FS.Save_Data——Data:1074
+FS.Save_Data——--------数据清空 准备写入.....
+FS.Save_Data——-------Data---Saving Done!!!!!!
+META_R7R_P3--------------save P_all_out.txt done!!!!!!
+META_R7R_P3-------部位轨迹-------imwrite(png_Tra_part, body_mask0)    done!!!!!!
+META_R7R_P3--------全部轨迹------imwrite(png_Tra_all, body_mask0)    done!!!!!!
+META_R7R_P3--P3------------------ok
+META_R7R_P4------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------！！！！
+DT.Sel_RNM--------机器正位运行-Front赋值......
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/cal_data/M_B2R_R.txt
+DR.txt2vec——尺寸4 4
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/cal_data/M_C2T.txt
+DR.txt2vec——尺寸4 4
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/pose_cap_R.txt
+DR.txt2vec——尺寸6 1
+META_R7R_P4--------机器正位运行-Front......
+D6T.Gen_M_C2B——Mat---变换矩阵计算......
+D6T.Gen_M_C2B——------done!!!
+VUA.Mat_simple——VU---采样矩阵.....
+VUA.Mat_simple——VU---采样矩阵边界
+VUA.Mat_simple——采样矩阵边界极值: 210, 253, 98, 166
+VUA.Mat_simple——边界极值修正: 150, 313, 38, 226
+VUA.Mat_simple——Mat------tra_mask done!!!
+VUA.Mat_simple——Vec------tra_mask done!!!
+D6T.Coor_Trans——xyz------采样赋值......
+D6T.Coor_Trans——xyz------points赋值......
+D6T.Coor_Trans——xyz------points赋值   done!!!!!
+META_R7R_P4--xyz------采样赋值......
+META_R7R_P4--P_all_out：1074
+D6T.Gen_6D——法向计算开始......
+D6T.Gen_6D——法向计算结束!!!!!!
+D6T.Gen_6D——The run time is: 0.40198
+D6T.Gen_6D——--6D--------Gen-------
+
+ P_all_out：1074
+D6T.Gen_6D——-----P_all_out制作......
+D6T.Gen_6D——-----P_all_out_6D 制作完成！！！！！！
+META_R7R_P4--------P_all_out_6D--保存txt---......
+FS.Save_Data——------Data--Saving......
+FS.Save_Data——Data:147
+FS.Save_Data——--------数据清空 准备写入.....
+FS.Save_Data——-------Data---Saving Done!!!!!!
+META_R7R_P4---------save---P_all_out_6D---ending!!!!!!!
+META_R7R_P4--trace_part selecting..............
+META_R7R_P4--trace_part selecting done.....................
+D6A.Add_Weight_6D——-----完成！！！！！！
+META_R7R_P4--平滑轨迹--!!!!!!!!!!!!!!!!!!!!!!!!
+D6A.Mov_avg——-----完成！！！！！！
+D6A.Mov_avg——-----完成！！！！！！
+D6A.Mov_avg——-----完成！！！！！！
+D6A.Smo_XYZ——-----完成！！！！！！
+D6A.Insert_Angle——-----完成！！！！！！
+D6A.Con_6D——6D---尾首衔接......
+D6A.Con_6D——X_Con：411
+D6A.Con_6D——尾首衔接完成！！！
+META_R7R_P4--calculate 6D trace ------------------------ending!!!!
+META_R7R_P4--Sel_out_x: 411
+
+ DR.txt2vec——文件读取
+DR.txt2vec——txt_addr:/sdcard/dy/algo_data/Pre_n.txt
+DR.txt2vec——尺寸1 1
+FS.Save_out_6D——-------------------Save-------Sel_out_6D......
+FS.Save_out_6D——Out_X:411
+FS.Save_out_6D——--------数据清空 准备写入.....
+FS.Save_out_6D——--------逆序.....
+FS.Save_out_6D——-------------------Save-------Sel_out_6D  done!!!!!
+META_R7R_P4正前朝左--轨迹逆行!!!!!
+META_R7R_P4--save _Select Out 6D trace ------------------------done done done !!!!!!!!!!!!!!!!!
+META_R7R_P4--P4-------ok！！！

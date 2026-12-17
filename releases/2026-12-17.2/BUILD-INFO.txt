@@ -1,0 +1,9 @@
+source repo:   deyee_teach_pendant
+source commit: 290c56725869cb99c609526a4b0651703b8520a7
+source branch: master
+build date:    2026-12-17.2
+platforms:     linux-x86_64 (deyee / bit 两个版本)
+builder:       tools/build_linux64.sh（VISION_DIR_NAME=deyee_vision_system / bit_vision_system）
+package:       releases/2026-12-17.2/（解压目录）
+notes:         两个版本分别默认读相对 exe 的 deyee_vision_system/ 与 bit_vision_system/；
+               运行时 config/vision_root.json 未打进包。

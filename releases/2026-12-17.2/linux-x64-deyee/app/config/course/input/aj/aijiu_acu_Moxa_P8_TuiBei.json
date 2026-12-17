@@ -1,0 +1,70 @@
+{
+    "course": {
+        "input_type": "acu",
+        "machine": "aj",
+        "name": "aijiu_acu_Moxa_P8_TuiBei",
+        "recognition": {
+            "head_direction": "auto",
+            "view": "leg_back"
+        },
+        "segments": [
+            {
+                "point_refs": [
+                    "BL37_L",
+                    "BL40_L",
+                    "BL57_L",
+                    "BL59_L",
+                    "BL59_R",
+                    "BL37_R",
+                    "BL40_R",
+                    "BL57_R"
+                ],
+                "technique": "Rotary_Moxibustio",
+                "time": 2,
+                "type": "point"
+            },
+            {
+                "point_refs": [
+                    "BL59_L",
+                    "BL57_L",
+                    "BL40_L",
+                    "BL37_L",
+                    "BL37_R",
+                    "BL40_R",
+                    "BL57_R",
+                    "BL59_R"
+                ],
+                "technique": "Meridian_Moxibustio",
+                "time": 8,
+                "type": "path"
+            },
+            {
+                "point_refs": [
+                    "BL40_R",
+                    "BL57_L",
+                    "BL40_L",
+                    "BL57_R"
+                ],
+                "technique": "Sparrow-Peck Moxibustion",
+                "time": 2,
+                "type": "point"
+            },
+            {
+                "point_refs": [
+                    "BL59_L",
+                    "BL57_L",
+                    "BL40_L",
+                    "BL37_L",
+                    "BL37_R",
+                    "BL40_R",
+                    "BL57_R",
+                    "BL59_R"
+                ],
+                "technique": "Meridian_Moxibustio",
+                "time": 8,
+                "type": "path"
+            }
+        ]
+    },
+    "version": 1
+}
