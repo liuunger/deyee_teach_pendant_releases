@@ -1,0 +1,107 @@
+{
+    "course": {
+        "input_type": "pixel",
+        "machine": "rn",
+        "name": "renai_custom_movement_config_offline",
+        "segments": [
+            {
+                "number_repeat": 1,
+                "params": {
+                    "r": 0.0,
+                    "spiral_density": 0.0,
+                    "wavy_density": 0.0
+                },
+                "point_refs": [
+                    [115.0, 105.0],
+                    [195.0, 105.0]
+                ],
+                "technique": "line_push",
+                "type": "path"
+            },
+            {
+                "number_repeat": 2,
+                "params": {
+                    "r": 0.0,
+                    "spiral_density": 0.0,
+                    "wavy_density": 0.0
+                },
+                "point_refs": [
+                    [115.0, 120.0],
+                    [195.0, 120.0]
+                ],
+                "technique": "line_push",
+                "type": "path"
+            },
+            {
+                "number_repeat": 1,
+                "params": {
+                    "r": 6.0,
+                    "spiral_density": 3.0,
+                    "wavy_density": 0.0
+                },
+                "point_refs": [
+                    [145.0, 125.0],
+                    [175.0, 125.0]
+                ],
+                "technique": "spiral_push",
+                "type": "path"
+            },
+            {
+                "number_repeat": 2,
+                "params": {
+                    "r": 0.0,
+                    "spiral_density": 0.0,
+                    "wavy_density": 0.0
+                },
+                "point_refs": [
+                    [115.0, 120.0],
+                    [195.0, 120.0]
+                ],
+                "technique": "line_push",
+                "type": "path"
+            },
+            {
+                "number_repeat": 1,
+                "params": {
+                    "r": 6.0,
+                    "spiral_density": 3.0,
+                    "wavy_density": 0.0
+                },
+                "point_refs": [
+                    [145.0, 125.0],
+                    [175.0, 125.0]
+                ],
+                "technique": "spiral_push",
+                "type": "path"
+            },
+            {
+                "number_repeat": 1,
+                "params": {
+                    "r": 6.0,
+                    "spiral_density": 0.0,
+                    "wavy_density": 3.0
+                },
+                "point_refs": [
+                    [120.0, 132.0],
+                    [190.0, 132.0]
+                ],
+                "technique": "wave_push",
+                "type": "path"
+            },
+            {
+                "number_repeat": 3,
+                "params": {
+                    "r": 0.0,
+                    "spiral_density": 0.0,
+                    "wavy_density": 0.0
+                },
+                "point_refs": [
+                    [160.0, 110.0]
+                ],
+                "technique": "point_press",
+                "type": "point"
+            }
+        ]
+    },
+    "version": 1
+}

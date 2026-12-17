@@ -1,0 +1,9 @@
+source repo:   deyee_teach_pendant
+source commit: 020748a251c29aec9eea4592bd9d7975b92f756a
+source branch: master
+build date:    2026-12-17
+platforms:     linux-x86_64
+builder:       tools/build_linux64.sh
+package:       releases/2026-12-17/（解压目录）
+notes:         视觉根目录默认切换为 bit_vision_system；本版仅 Linux x86_64。
+               发布前请确认 Linux 冒烟结果并写入 CHANGELOG。

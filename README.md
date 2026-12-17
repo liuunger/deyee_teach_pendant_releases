@@ -8,6 +8,7 @@
 
 | 版本 | 平台 | 交付目录 | 源提交 |
 |------|------|----------|--------|
+| [2026-12-17](releases/2026-12-17/) | Linux x86_64 | `releases/2026-12-17/` | `020748a2`（master） |
 | [2026-12-08.3](releases/2026-12-08.3/) | Windows x64 + Linux x86_64 | `releases/2026-12-08.3/` | `40a0c5e5`（master） |
 
 ## 快速开始
@@ -23,7 +24,7 @@
 ### Linux x86_64
 
 ```bash
-cd releases/2026-12-08.3/linux-x64
+cd releases/2026-12-17/linux-x64
 ./run.sh
 ```
 
@@ -32,8 +33,10 @@ Linux 版的 Qt / OpenCV / fmt 使用系统依赖，包内已带 OpenNI2；
 
 ## 相机配置
 
-包内 `deyee_vision_system/config/vision_setting.json` 已包含
-`orbbec_gemini_305` / `orbbec_gemini_336L`。
+- `2026-12-17`：包内视觉配置位于 `app/bit_vision_system/config/vision_setting.json`；
+  程序默认视觉根目录已切换为 `bit_vision_system`。
+- `2026-12-08.3`：包内 `deyee_vision_system/config/vision_setting.json` 已包含
+  `orbbec_gemini_305` / `orbbec_gemini_336L`。
 
 ## 版本记录
 

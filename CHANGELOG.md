@@ -1,5 +1,18 @@
 # 变更记录
 
+## 2026-12-17
+
+- 变更：视觉根目录默认切换为 `bit_vision_system`——`deyee::visionRoot()` 候选目录与
+  编译期默认根目录均指向 `bit_vision_system`，所有页面/服务（3D 轨迹、轨迹页、课程树、
+  标定、力传感器、配置等）统一跟随；采集抓拍拷贝路径去除写死的 `deyee_vision_system`。
+- 打包：发布包内视觉配置目录改为 `app/bit_vision_system/config/vision_setting.json`；
+  `tools/build_linux64.sh` / `tools/build_win64.sh` 同步支持。
+- 功能更新（相对 2026-12-08.3）：3D 回放区间双把手滑块与区间播放、力矢量全量显示与
+  差值着色、数据源下拉合并等（源提交 `40a0c5e5` → `020748a2`）。
+- 平台：本版仅提供 Linux x86_64 交付目录（本机未安装 Windows 交叉编译工具链，未重打
+  Windows 包）；Windows 版仍见 `2026-12-08.3`。
+- 交付：`releases/2026-12-17/`（解压目录；源提交 `020748a2`，master）。
+
 ## 2026-12-08.3
 
 - 修复：2026-12-08.2 包内 `vision_setting.json` 是构建时快照（21:24），未包含随后识别的
