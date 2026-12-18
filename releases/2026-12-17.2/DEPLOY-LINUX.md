@@ -1,14 +1,23 @@
 # Linux x86_64 构建与部署
 
-- 构建机：Ubuntu 22.04 x86_64
+- 构建机：按 Ubuntu 版本分别构建（22.04 / 24.04）
 - 目标：Linux x86_64（ELF 64-bit）
 - 脚本：`tools/build_linux64.sh`
 - 产物：`build-linux64/deyee_teach_pendant`（Release）+ `dist/linux-x64/`
 
 ## 1. 产物
 
+本版本按构建用 Ubuntu 版本分为两个变体（同一源提交，仅构建环境不同）：
+
 ```
-dist/linux-x64/
+releases/2026-12-17.2/
+├─ ubuntu22.04-x64/               Ubuntu 22.04 构建（glibc 2.35 / libfmt8 / OpenCV 4.5d）
+└─ ubuntu24.04-x64/               Ubuntu 24.04 构建（glibc 2.38 / libfmt9 / OpenCV 4.6）
+```
+
+每个变体目录结构如下（`dist/linux-x64/` 为其构建输出名）：
+
+```
 ├─ run.sh                         启动脚本（切到 app/，注入随包 OpenNI2 路径）
 ├─ app/
 │  ├─ deyee_teach_pendant         Release 二进制（ELF 64-bit x86-64）
@@ -21,7 +30,7 @@ dist/linux-x64/
 ## 2. 运行
 
 ```bash
-cd linux-x64
+cd releases/2026-12-17.2/ubuntu22.04-x64   # 24.04 机器用 ubuntu24.04-x64
 ./run.sh
 ```
 
@@ -38,15 +47,16 @@ cd linux-x64
 
 ## 3. 系统依赖
 
-Qt / OpenCV / fmt 使用系统包（与现有 Linux 现场部署一致），未打入包内：
+Qt / OpenCV / fmt 使用系统包（与现有 Linux 现场部署一致），未打入包内；
+依赖版本须与变体的构建系统一致：
 
-| 依赖 | Ubuntu 22.04 包 | 说明 |
-|------|-----------------|------|
-| Qt 5.15 | `libqt5core5a` `libqt5gui5` `libqt5widgets5` `libqt5network5` `libqt5concurrent5` `libqt5opengl5` | GUI/网络/GL |
-| Qt 平台插件 | `qt5-gtk-platformtheme` 或 `libqt5gui5` 自带 `platforms/libqxcb.so` | X11 |
-| OpenCV 4.5 | `libopencv-core4.5d` 及各模块运行库（`libopencv-*4.5d`） | 链接了 pkg-config 全模块 |
-| fmt | `libfmt8` | spdlog 外部 fmt |
-| OpenGL | 系统 Mesa/显卡驱动 | 3D 页面 |
+| 依赖 | Ubuntu 22.04 包 | Ubuntu 24.04 包（参考） | 说明 |
+|------|-----------------|------------------------|------|
+| Qt 5.15 | `libqt5core5a` `libqt5gui5` `libqt5widgets5` `libqt5network5` `libqt5concurrent5` `libqt5opengl5` | `libqt5core5t64` `libqt5gui5t64` `libqt5widgets5t64` `libqt5network5t64` `libqt5concurrent5t64` `libqt5opengl5t64` | GUI/网络/GL |
+| Qt 平台插件 | `qt5-gtk-platformtheme` 或 `libqt5gui5` 自带 `platforms/libqxcb.so` | 同左 | X11 |
+| OpenCV 4.5 / 4.6 | `libopencv-core4.5d` 及各模块运行库（`libopencv-*4.5d`） | `libopencv-core406t64` 及各模块运行库（`libopencv-*406t64`） | 链接了 pkg-config 全模块 |
+| fmt | `libfmt8` | `libfmt9` | spdlog 外部 fmt |
+| OpenGL | 系统 Mesa/显卡驱动 | 同左 | 3D 页面 |
 
 OpenNI2 **已随包**，无需系统安装；Astra 相机的 udev 规则/权限仍需按 Orbbec 驱动安装说明配置。
 
@@ -78,10 +88,12 @@ make -j$(nproc)
 
 已验证：
 
-- 全量编译 0 error，产出 ELF 64-bit x86-64（Release 3.8 MB）；
-- 交付包通过离屏冒烟：`QT_QPA_PLATFORM=offscreen timeout 8 ./run.sh` 持续运行到超时
-  （exit 124），主题加载成功，无缺失动态库；
-- `ldd` 无 `not found`。
+- 全量编译 0 error，产出 ELF 64-bit x86-64；
+- `ubuntu22.04-x64` 在本机（Ubuntu 22.04，glibc 2.35 / fmt8 / OpenCV 4.5d）通过离屏冒烟：
+  `QT_QPA_PLATFORM=offscreen timeout 6 ./run.sh` 持续运行到超时（exit 124），
+  主题加载成功，`ldd` 无 `not found`；
+- `ubuntu24.04-x64` 为原 Ubuntu 24.04 构建产物，`ldd` 确认需要 glibc 2.38 / fmt9 / OpenCV 4.6，
+  需在 Ubuntu 24.04 上运行（本机 22.04 无法加载，属预期）。
 
 未验证：
 

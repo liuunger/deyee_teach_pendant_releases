@@ -1,9 +1,19 @@
 source repo:   deyee_teach_pendant
 source commit: 9fd7daf34c6e3f833ccd2ea610fc083e4f0ec79d
 source branch: master
-build date:    2026-12-17
 platforms:     linux-x86_64
 builder:       tools/build_linux64.sh
-package:       releases/2026-12-17.2/（解压目录）
+package:       releases/2026-12-17.2/（解压目录，按 Ubuntu 版本分目录）
+
+变体（同一源提交，仅构建环境不同）：
+  ubuntu22.04-x64/
+    build date: 2026-12-18
+    build env:  Ubuntu 22.04 x86_64（glibc 2.35 / libfmt8 / OpenCV 4.5d / Qt 5.15）
+    适用系统:   Ubuntu 22.04 x86_64
+  ubuntu24.04-x64/
+    build date: 2026-12-17
+    build env:  Ubuntu 24.04 x86_64（glibc 2.38 / libfmt9 / OpenCV 4.6 / Qt 5.15）
+    适用系统:   Ubuntu 24.04 x86_64（不能在 Ubuntu 22.04 运行）
+
 notes:         单版本；状态栏选择视觉目录并持久化，自动探测 deyee_vision_system / bit_vision_system。
                运行时 config/vision_root.json 未打进包。

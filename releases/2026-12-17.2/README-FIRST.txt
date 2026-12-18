@@ -1,10 +1,11 @@
 Deyee 示教器交付包（Linux x86_64）
 ==================================
 
-目录：
-  linux-x64/          Linux 版（x86_64）
-                      运行：cd linux-x64 && ./run.sh
-                      OpenNI2 已随包，无需另补
+按本机 Ubuntu 版本选择目录（两目录均自带 OpenNI2，无需另补）：
+  ubuntu22.04-x64/    Ubuntu 22.04 构建（glibc 2.35 / fmt8 / OpenCV 4.5d）
+                      运行：cd ubuntu22.04-x64 && ./run.sh
+  ubuntu24.04-x64/    Ubuntu 24.04 构建（glibc 2.38 / fmt9 / OpenCV 4.6）
+                      运行：cd ubuntu24.04-x64 && ./run.sh
   DEPLOY-LINUX.md     Linux 构建/部署/系统依赖细节
 
 视觉服务地址：

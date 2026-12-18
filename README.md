@@ -8,9 +8,14 @@
 
 | 版本 | 平台 | 交付目录 | 源提交 |
 |------|------|----------|--------|
-| [2026-12-17.2](releases/2026-12-17.2/) | Linux x86_64（单版本） | `releases/2026-12-17.2/` | `9fd7daf3`（master） |
+| [2026-12-17.2](releases/2026-12-17.2/) | Linux x86_64（单版本，按 Ubuntu 分 22.04 / 24.04 两个变体） | `releases/2026-12-17.2/ubuntu22.04-x64/` · `ubuntu24.04-x64/` | `9fd7daf3`（master） |
 | [2026-12-17](releases/2026-12-17/) | Linux x86_64 | `releases/2026-12-17/` | `020748a2`（master） |
 | [2026-12-08.3](releases/2026-12-08.3/) | Windows x64 + Linux x86_64 | `releases/2026-12-08.3/` | `40a0c5e5`（master） |
+
+> **构建环境备注**：`2026-12-17.2` 提供两个 Ubuntu 适配变体（同一源提交 `9fd7daf3`，仅构建环境不同）：
+> `ubuntu22.04-x64`（glibc 2.35 / libfmt8 / OpenCV 4.5d，2026-12-18 重编）与
+> `ubuntu24.04-x64`（glibc 2.38 / libfmt9 / OpenCV 4.6，2026-12-17 构建）。请按本机 Ubuntu 版本选择。
+> `2026-12-17` 的 Linux 二进制仍为 Ubuntu 24.04 构建，Ubuntu 22.04 上请使用 `2026-12-17.2/ubuntu22.04-x64` 或 `2026-12-08.3`。
 
 ## 快速开始
 
@@ -24,9 +29,13 @@
 
 ### Linux x86_64
 
+按本机 Ubuntu 版本选择变体目录：
+
 ```bash
-cd releases/2026-12-17.2/linux-x64
-./run.sh
+# Ubuntu 22.04
+cd releases/2026-12-17.2/ubuntu22.04-x64 && ./run.sh
+# Ubuntu 24.04
+cd releases/2026-12-17.2/ubuntu24.04-x64 && ./run.sh
 ```
 
 单一版本不区分 deyee / bit：自动探测相对 exe 的 `deyee_vision_system/` 与 `bit_vision_system/`；

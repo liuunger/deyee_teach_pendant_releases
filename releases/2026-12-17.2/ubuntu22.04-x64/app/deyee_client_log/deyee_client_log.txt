@@ -1,0 +1,8 @@
+[2026-12-18 16:19:25.738] [info] [tcp_async_client.cpp:338] TcpAsyncClient: disconnected
+[2026-12-18 16:19:25.905] [info] [home.cpp:1317] home: 已选课程同步为 Abdomen_00，本地配方 0 条（site=, technique=），头朝向=right，解析成功
+[2026-12-18 16:19:29.739] [info] [tcp_async_client.cpp:338] TcpAsyncClient: disconnected
+[2026-12-18 16:19:29.840] [info] [tcp_async_client.cpp:338] TcpAsyncClient: disconnected
+[2026-12-18 16:19:48.256] [info] [tcp_async_client.cpp:338] TcpAsyncClient: disconnected
+[2026-12-18 16:19:48.422] [info] [home.cpp:1317] home: 已选课程同步为 Abdomen_00，本地配方 0 条（site=, technique=），头朝向=right，解析成功
+[2026-12-18 16:19:52.995] [info] [tcp_async_client.cpp:338] TcpAsyncClient: disconnected
+[2026-12-18 16:19:53.096] [info] [tcp_async_client.cpp:338] TcpAsyncClient: disconnected

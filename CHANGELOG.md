@@ -7,9 +7,14 @@
 - 新增：状态栏显示当前「服务端地址」，并提供「选择视觉目录…」按钮；选择后持久化到
   `config/vision_root.json`（优先存相对 exe 路径），所有页面实时解析立即生效；
   环境变量 `DEYEE_VISION_ROOT` 仍可临时覆盖；未选择且探测不到时状态栏提示「未选择」。
-- 打包：恢复单 Linux 交付目录 `releases/2026-12-17.2/linux-x64/`；运行时 `vision_root.json`
+- 打包：Linux 交付目录按构建用 Ubuntu 版本分为两个变体：`ubuntu22.04-x64/` 与
+  `ubuntu24.04-x64/`（同一源提交，仅构建环境不同）；运行时 `vision_root.json`
   不进入交付包。
 - 交付：`releases/2026-12-17.2/`（源提交见 `BUILD-INFO.txt`，master）。
+- Ubuntu 适配（2026-12-18）：原 Linux 二进制为 Ubuntu 24.04 构建（需 glibc 2.38 / libfmt9 / OpenCV 4.6），
+  在 Ubuntu 22.04 上无法启动；现用 Ubuntu 22.04（glibc 2.35 / libfmt8 / OpenCV 4.5d）
+  基于同一源提交 `9fd7daf3` 重新编译为 `ubuntu22.04-x64/`，原产物保留为 `ubuntu24.04-x64/`。
+  `2026-12-17` 版本同为 Ubuntu 24.04 构建、未重编。
 
 ## 2026-12-17
 
